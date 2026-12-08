@@ -1,6 +1,6 @@
 # GLP-1 receptor agonists and cardiovascular outcomes in type 2 diabetes: an updated systematic review and meta-analysis
 
-**Protocol, version 1.0, 8 December 2026.**
+**Protocol, version 1.1, 8 December 2026.**
 
 Authors: Mahmood Ahmad (Royal Free Hospital, London, United Kingdom; ORCID 0000-0001-9107-3704), reviewer 1; Henrietta Oluchukwu Nwosu (clinician), reviewer 2.
 Guarantor: Mahmood Ahmad. Funding: none. Competing interests: both reviewers declare none.
@@ -38,6 +38,8 @@ of 10 known trial reports (990 records, of which 287 had been added from 1 Augus
 this is not an independent test of sensitivity. The strategy has not been peer reviewed (PRESS).
 
 ## 5. Selection
+*Replaced by Amendment 1 (section 11).*
+
 Two reviewers screen every record independently, by title and abstract, without any AI suggestion on screen. Disagreements and
 "unsure" records go to full text and are settled together. Duplicates are removed inside the checking page.
 
@@ -76,4 +78,24 @@ take responsibility for all content. Reporting follows PRISMA 2020, PRISMA-S for
 AI use. The target journal's AI policy is checked before submission.
 
 ## 11. Amendments
-None yet. Changes after release are listed here with date and reason.
+Changes after release are listed here with date and reason.
+
+### Amendment 1, 8 December 2026 (replaces the selection method in section 5)
+
+**Made before** any AI scoring of the search results and before any human screening decision. Made **after** the searches
+(287 PubMed and 187 ClinicalTrials.gov records) and after reviewer 2 had completed data verification.
+**Reason:** to reduce screening workload.
+
+1. Synthesis Screener scores all 474 records twice, in separate runs, with the two released frozen prompts
+   (`llm_screen_prompt.md`, `llm_screen_prompt_v3.md`) and the eligibility criteria of section 2.
+2. A record is excluded by AI **only if both scores are below 25**.
+3. Both reviewers independently screen, without seeing scores, every other record plus a random sample of 50 AI-excluded
+   records (all of them if fewer than 50), mixed in and not marked.
+4. If either reviewer includes any sampled record, and it is confirmed eligible at full text, both reviewers screen every
+   AI-excluded record.
+5. The ten starting trials' own reports and registry records that appear in the search are checked against the scores and the
+   result is reported; if AI would have excluded any of them, both reviewers screen all 474 records.
+
+**Limitations.** Most AI-excluded records are not seen by a person. In earlier tests Synthesis Screener did not demonstrate 99%
+recall (pooled recall about 98% for a single prompt), and it has not been validated on registry records. A sample of 50 cannot
+rule out a small number of missed records. The PRISMA flow diagram reports AI and human exclusions separately.
