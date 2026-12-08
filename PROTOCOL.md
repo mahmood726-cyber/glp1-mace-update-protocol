@@ -1,8 +1,9 @@
 # GLP-1 receptor agonists and cardiovascular outcomes in type 2 diabetes: an updated systematic review and meta-analysis
 
-**Protocol, version 1.2, 8 December 2026.**
+**Protocol, version 1.3, 8 December 2026.**
 
 Authors: Mahmood Ahmad (Royal Free Hospital, London, United Kingdom; ORCID 0000-0001-9107-3704), reviewer 1; Henrietta Oluchukwu Nwosu (clinician), reviewer 2.
+Second screener and data checker from Amendment 3: Ahmed Mansour.
 Guarantor: Mahmood Ahmad. Funding: none. Competing interests: both reviewers declare none.
 
 ## 1. What was already known when this was written
@@ -123,3 +124,20 @@ suggestions in the earlier project (section 9). No claim about AI accuracy is ma
 
 **Correction to section 9.** Its first item (records AI would have sent back) belonged to the selection method that Amendment 1
 replaced, and is not reported.
+
+### Amendment 3, 8 December 2026 (changes who screens and verifies data)
+
+**Made after** Ahmed Mansour had saved decisions on 92 of the 93 records, and before those decisions were compared with anyone
+else's. At that time no data verification by Ahmed Mansour and no saved answers from reviewer 1 (Mahmood Ahmad) existed.
+**Reason:** reviewer workload.
+
+1. Ahmed Mansour takes Mahmood Ahmad's place in screening (section 5 and Amendment 1) and data verification (section 6).
+   Ahmed Mansour and Henrietta Nwosu do both independently. Neither assesses the other's answers before saving their own.
+2. They settle their differences together; Mahmood Ahmad may help decide. Rule 4 of Amendment 1 applies to the two of them.
+3. Unchanged: risk of bias follows Amendment 2 (Henrietta Nwosu and AI, differences decided by Henrietta Nwosu and Mahmood
+   Ahmad); the AMSTAR 2 appraisal and GRADE ratings stay with Mahmood Ahmad and Henrietta Nwosu.
+4. Ahmed Mansour declared, in the checking page, not having seen the earlier values or AI judgements. The statement in
+   section 9 that neither reviewer is naive to the data therefore applies to Mahmood Ahmad and Henrietta Nwosu, not to Ahmed
+   Mansour. Ahmed Mansour verifies values that AI had already extracted, so this is still verification, not extraction.
+5. Ahmed Mansour's affiliation, competing interests and authorship are not yet settled. Authorship will follow the ICMJE
+   criteria and be stated in the paper.
