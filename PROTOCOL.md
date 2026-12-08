@@ -1,0 +1,79 @@
+# GLP-1 receptor agonists and cardiovascular outcomes in type 2 diabetes: an updated systematic review and meta-analysis
+
+**Protocol, version 1.0, 8 December 2026.**
+
+Authors: Mahmood Ahmad (Royal Free Hospital, London, United Kingdom; ORCID 0000-0001-9107-3704), reviewer 1; Henrietta Oluchukwu Nwosu (clinician), reviewer 2.
+Guarantor: Mahmood Ahmad. Funding: none. Competing interests: both reviewers declare none.
+
+## 1. What was already known when this was written
+This protocol was written **after** the results were known. The authors had already extracted data from, pooled and judged the
+ten trials below in an unpublished project (main hazard ratio about 0.86). It is not a prospective registration, and the review
+is not eligible for PROSPERO. A public GitHub release dates the plan for the update; it does not make it prospective.
+
+## 2. Question and eligibility
+- Population: adults with type 2 diabetes and established cardiovascular disease or high cardiovascular risk, including chronic kidney disease.
+- Intervention: a GLP-1 receptor agonist acting on that receptor alone. Comparator: placebo.
+- Design: randomised, at least 1,000 participants, median follow-up at least 12 months.
+- Primary outcome: time to first major adverse cardiovascular event (MACE), as the trial defined it (ELIXA's four-point outcome accepted and flagged).
+- Secondary outcomes: cardiovascular death, myocardial infarction, stroke, death from any cause. Non-fatal infarction and stroke are used where reported, otherwise fatal or non-fatal.
+- A kidney-outcome trial reporting MACE is eligible (FLOW). Device-delivered exenatide (FREEDOM-CVO) is a sensitivity analysis only.
+
+## 3. Update design
+The starting set is the ten trials in Hasebe 2025 (PMID 40926380; PubMed and Embase to 22 August 2025): ELIXA, LEADER, SUSTAIN-6,
+EXSCEL, HARMONY, REWIND, PIONEER-6, AMPLITUDE-O, SOUL, FLOW. Both reviewers appraise that review with AMSTAR 2; if its search or
+selection is rated seriously flawed, the search below is run without a date limit instead.
+
+## 4. Searches
+| Source | Dates | Strategy |
+|---|---|---|
+| PubMed | records added from 1 August 2025 (Entrez date) | `search_pubmed.txt`, exactly as written |
+| ClinicalTrials.gov (API v2 or an AACT snapshot; which, and its date, are recorded) | all dates, enrolment at least 1,000 | each agent named in the first group of `search_pubmed.txt` as intervention; status completed, active not recruiting, terminated or unknown |
+
+Embase, CENTRAL and WHO ICTRP are **not** searched in the update. This is a limitation: a report indexed only in Embase would be
+missed. Eligible trials must have at least 1,000 participants, and the registry search is intended to find such trials whether or
+not a report is indexed; it cannot find trials registered only elsewhere.
+
+The PubMed query is a translation, made with Synthesis Search, of an Ovid MEDLINE strategy. Before this protocol it retrieved 10
+of 10 known trial reports (990 records, of which 287 had been added from 1 August 2025). Those reports guided its development, so
+this is not an independent test of sensitivity. The strategy has not been peer reviewed (PRESS).
+
+## 5. Selection
+Two reviewers screen every record independently, by title and abstract, without any AI suggestion on screen. Disagreements and
+"unsure" records go to full text and are settled together. Duplicates are removed inside the checking page.
+
+**AI in selection:** after both reviewers have saved their decisions, Synthesis Screener (Claude, two frozen prompts,
+`llm_screen_prompt.md` and `llm_screen_prompt_v3.md`) scores every PubMed record. A record either prompt scores 25 or more that
+both reviewers excluded is shown to them again. AI never excludes a record.
+
+## 6. Data
+Trial results were first extracted by AI-written scripts and AI reading in the earlier project. For this review **two reviewers
+independently verify every value** (51: five outcomes in ten trials, plus FREEDOM-CVO MACE) against a picture of its source with
+the numbers circled. About one value in eight is deliberately altered for each reviewer; detection is reported. This is
+verification, **not independent duplicate extraction**.
+
+## 7. Risk of bias
+RoB 2, effect of assignment, for the primary outcome in the ten trials, judged by two reviewers independently with a written
+reason for each domain. Reviewers see quotations located by AI, never the AI's judgement, and can open the full paper. Overall
+judgement follows the RoB 2 rule (high if any domain is high; some concerns if any domain has some concerns).
+
+## 8. Synthesis
+Log hazard ratios; random effects with REML; Hartung-Knapp confidence interval, variance factor not below 1; 95% prediction
+interval on k-1 degrees of freedom. Sensitivity analyses of MACE: without ELIXA; without FLOW; adding FREEDOM-CVO. No other
+analyses are planned; any added later is labelled post hoc. Certainty of evidence by GRADE, agreed by both reviewers.
+Small-study effects: funnel plot for MACE only if there are at least ten trials, interpreted cautiously. Code: `analyse.py`.
+
+## 9. Evaluation of AI assistance (reported descriptively)
+Records AI would have sent back and how many changed decision; agreement between reviewers (percentage and Cohen's kappa);
+detection of altered values. **Limitation:** both reviewers worked on the earlier project: both signed off its values before this protocol, reviewer 1
+judged its risk of bias with AI suggestions on screen, and reviewer 2 answered its network risk-of-bias questions. Neither
+reviewer is naive to the data. Their agreement and error detection must not be read as those of independent, unexposed
+reviewers, and no claim about AI accuracy is made from them.
+
+## 10. AI use and responsibility
+Claude (Anthropic; model Claude Sonnet 5.5, dates recorded) drafted this protocol, wrote the code, runs the searches, located source
+passages, scores records as in section 5, and will draft manuscript text. It is not an author. The authors check and
+take responsibility for all content. Reporting follows PRISMA 2020, PRISMA-S for the searches, and the PRISMA-trAIce proposal for
+AI use. The target journal's AI policy is checked before submission.
+
+## 11. Amendments
+None yet. Changes after release are listed here with date and reason.
