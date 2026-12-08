@@ -1,6 +1,6 @@
 # GLP-1 receptor agonists and cardiovascular outcomes in type 2 diabetes: an updated systematic review and meta-analysis
 
-**Protocol, version 1.1, 8 December 2026.**
+**Protocol, version 1.2, 8 December 2026.**
 
 Authors: Mahmood Ahmad (Royal Free Hospital, London, United Kingdom; ORCID 0000-0001-9107-3704), reviewer 1; Henrietta Oluchukwu Nwosu (clinician), reviewer 2.
 Guarantor: Mahmood Ahmad. Funding: none. Competing interests: both reviewers declare none.
@@ -54,6 +54,8 @@ the numbers circled. About one value in eight is deliberately altered for each r
 verification, **not independent duplicate extraction**.
 
 ## 7. Risk of bias
+*Who assesses is changed by Amendment 2 (section 11).*
+
 RoB 2, effect of assignment, for the primary outcome in the ten trials, judged by two reviewers independently with a written
 reason for each domain. Reviewers see quotations located by AI, never the AI's judgement, and can open the full paper. Overall
 judgement follows the RoB 2 rule (high if any domain is high; some concerns if any domain has some concerns).
@@ -99,3 +101,25 @@ Changes after release are listed here with date and reason.
 **Limitations.** Most AI-excluded records are not seen by a person. In earlier tests Synthesis Screener did not demonstrate 99%
 recall (pooled recall about 98% for a single prompt), and it has not been validated on registry records. A sample of 50 cannot
 rule out a small number of missed records. The PRISMA flow diagram reports AI and human exclusions separately.
+
+### Amendment 2, 8 December 2026 (changes who assesses risk of bias, section 7)
+
+**Made after** reviewer 2 had completed the data verification and all 50 risk-of-bias judgements and had begun screening, and
+before those judgements were compared with the AI's. No saved answers from reviewer 1 existed. **Reason:** to reduce reviewer
+workload.
+
+1. Reviewer 2 is the only human who assesses risk of bias independently. Reviewer 1 does not.
+2. The second assessment is AI (Claude Sonnet 5.5). Its 50 judgements were made and stored on 28 November 2026, in the earlier
+   project, and are not changed. SHA-256 of the stored file:
+   `16d5bc87ad661fcca7a471af9272ac1c407c8e089d269023dab0be00b6e74275`.
+3. Where reviewer 2 and the AI differ, both reviewers discuss the item and decide, with a written reason. Where they agree,
+   that judgement stands. Every final judgement is accepted by a person.
+4. Screening and data verification are unchanged: both reviewers do them independently.
+5. Agreement between reviewer 2 and the AI (percentage and Cohen's kappa) is reported descriptively.
+
+**Limitations.** This is one human assessor and one AI, **not two independent human assessors**. The two are not fully
+independent: the quotations reviewer 2 read were located by the same AI. Reviewer 1, who helps settle differences, had seen AI
+suggestions in the earlier project (section 9). No claim about AI accuracy is made from the agreement.
+
+**Correction to section 9.** Its first item (records AI would have sent back) belonged to the selection method that Amendment 1
+replaced, and is not reported.
