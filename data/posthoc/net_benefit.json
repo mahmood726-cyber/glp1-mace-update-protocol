@@ -1,0 +1,125 @@
+{
+ "hr": 0.862747371262602,
+ "hr_lo": 0.809626405306394,
+ "hr_hi": 0.91935369417558,
+ "horizon_years": 3.0,
+ "typical_risk_3y": 0.12470998340151607,
+ "scenarios": [
+  {
+   "name": "Lower starting risk",
+   "risk_3y_per_1000": 60.0,
+   "avoided": 8.017002365166503,
+   "avoided_lo": 4.702344011649096,
+   "avoided_hi": 11.138148249128454,
+   "nnt": 124.73490145705242,
+   "nnt_lo": 89.78153079245006,
+   "nnt_hi": 212.6598984512202,
+   "avoided_per_serious_harm_added": 2.6395291606997215
+  },
+  {
+   "name": "Typical starting risk (from the trials)",
+   "risk_3y_per_1000": 124.70998340151607,
+   "avoided": 16.149267032739445,
+   "avoided_lo": 9.453124573932548,
+   "avoided_hi": 22.47920325792052,
+   "nnt": 61.92231498635187,
+   "nnt_lo": 44.48556243414237,
+   "nnt_hi": 105.78512873484698,
+   "avoided_per_serious_harm_added": 5.317007444335104
+  },
+  {
+   "name": "Higher starting risk",
+   "risk_3y_per_1000": 200.0,
+   "avoided": 24.88069740491755,
+   "avoided_lo": 14.526881149125314,
+   "avoided_hi": 34.71668482447438,
+   "nnt": 40.19179943896407,
+   "nnt_lo": 28.804593671773222,
+   "nnt_hi": 68.837900560659,
+   "avoided_per_serious_harm_added": 8.191755889230278
+  }
+ ],
+ "serious_harms_added": {
+  "labels": [
+   "Serious pancreatitis",
+   "Serious gallbladder or biliary disease"
+  ],
+  "excess": 3.037285014514198
+ },
+ "other_harms": [
+  {
+   "label": "Discontinuation because of adverse events",
+   "excess": 34.22667793728884,
+   "lo": 20.872208441536575,
+   "hi": 49.39861386388568,
+   "certainty": "Moderate"
+  },
+  {
+   "label": "Serious pancreatitis",
+   "excess": 0.6298072418646169,
+   "lo": -0.39035162963863346,
+   "hi": 1.9668863581106675,
+   "certainty": "Low"
+  },
+  {
+   "label": "Serious gallbladder or biliary disease",
+   "excess": 2.4074777726495813,
+   "lo": 0.2604093690582437,
+   "hi": 5.027252844382164,
+   "certainty": "Moderate"
+  },
+  {
+   "label": "Serious hypoglycaemia",
+   "excess": -2.5257813195091963,
+   "lo": -4.454944953901154,
+   "hi": -0.08520308000397811,
+   "certainty": "Moderate"
+  },
+  {
+   "label": "Nausea",
+   "excess": 100.33838583539118,
+   "lo": 64.59777757639255,
+   "hi": 148.2987062696773,
+   "certainty": "Very low"
+  },
+  {
+   "label": "Vomiting",
+   "excess": 55.708118910124654,
+   "lo": 24.389253026766145,
+   "hi": 105.07788792534298,
+   "certainty": "Very low"
+  },
+  {
+   "label": "Diarrhoea",
+   "excess": 41.19894943026799,
+   "lo": 5.706212998694172,
+   "hi": 94.58418872071248,
+   "certainty": "Very low"
+  }
+ ],
+ "risk_difference_check": {
+  "k": 10,
+  "trials": [
+   "ELIXA",
+   "LEADER",
+   "SUSTAIN-6",
+   "EXSCEL",
+   "HARMONY",
+   "REWIND",
+   "PIONEER-6",
+   "AMPLITUDE-O",
+   "SOUL",
+   "FLOW-MACE"
+  ],
+  "spread_of_logit_control_risk": 0.3867015536450486,
+  "control_risk_pooled_crude": 0.12113294604886456,
+  "median_followup_years_mean": 2.8842999999999996,
+  "pooled_rd_per_1000": -14.632025826089404,
+  "rd_lo_per_1000": -19.372636554356628,
+  "rd_hi_per_1000": -9.891415097822177,
+  "tau2": 5.9608609865491405e-06,
+  "hr_implied_at_same_control_risk_per_1000": -15.714367896645445,
+  "note": "Crude proportions over each trial's own follow-up; trials differ in length (median follow-up 1.6 to 5.4 years) so this is a cross-check on size, not a replacement."
+ },
+ "note": "Harms are over each trial's own follow-up and do not scale with starting heart risk; certainty differs by harm (see the harms table). Tolerability harms are not weighed against events here; that weighing is the committee's."
+}

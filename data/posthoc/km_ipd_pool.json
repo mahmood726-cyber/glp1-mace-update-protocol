@@ -1,0 +1,757 @@
+{
+  "note": "Pseudo-patients rebuilt from published figures; not individual patient data. Added after the results were known.",
+  "trials": {
+    "ELIXA": {
+      "loghr": 0.016542793642,
+      "se": 0.071341514576,
+      "ph_p": 0.25014394969,
+      "events": 786,
+      "n": 6068
+    },
+    "LEADER": {
+      "loghr": -0.14336885179,
+      "se": 0.055255648694,
+      "ph_p": 0.43153101939,
+      "events": 1316,
+      "n": 9340
+    },
+    "SUSTAIN-6": {
+      "loghr": -0.3073364298,
+      "se": 0.1283614877,
+      "ph_p": 0.77738439261,
+      "events": 248,
+      "n": 3297
+    },
+    "EXSCEL": {
+      "loghr": -0.075685651729,
+      "se": 0.048254547701,
+      "ph_p": 0.77395530913,
+      "events": 1720,
+      "n": 14752
+    },
+    "REWIND": {
+      "loghr": -0.089065990771,
+      "se": 0.054712488394,
+      "ph_p": 0.020052960269,
+      "events": 1338,
+      "n": 9901
+    },
+    "PIONEER-6": {
+      "loghr": -0.22829107624,
+      "se": 0.17063591259,
+      "ph_p": 0.20194154967,
+      "events": 139,
+      "n": 3183
+    },
+    "AMPLITUDE-O": {
+      "loghr": -0.39691092416,
+      "se": 0.10952359204,
+      "ph_p": 0.19588044734,
+      "events": 342,
+      "n": 4076
+    },
+    "SOUL": {
+      "loghr": -0.15301045703,
+      "se": 0.057574952234,
+      "ph_p": 0.07190954834,
+      "events": 1212,
+      "n": 9650
+    },
+    "FLOW": {
+      "loghr": -0.21409709126,
+      "se": 0.094611968843,
+      "ph_p": 0.65642695528,
+      "events": 451,
+      "n": 3533
+    },
+    "HARMONY": {
+      "loghr": -0.24129158138,
+      "se": 0.07255147578,
+      "ph_p": 0.032290311512,
+      "events": 770,
+      "n": 9463
+    }
+  },
+  "furthest": "AMPLITUDE-O",
+  "overall": {
+    "all": {
+      "label": "All rebuilt trials",
+      "one_stage": {
+        "k": 10,
+        "patients": 73263,
+        "events": 8322,
+        "hr": 0.87291828083,
+        "lo": 0.83607796954,
+        "hi": 0.9113818959,
+        "ph_p": 0.0093581240089
+      },
+      "two_stage": {
+        "k": 10,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "AMPLITUDE-O",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.79229510467,
+        "hi": 0.928331568,
+        "tau2": 0.0051945592648,
+        "I2": 50.7111357717,
+        "hr": 0.85762028709
+      },
+      "published": {
+        "k": 10,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "AMPLITUDE-O",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.80962640531,
+        "hi": 0.91935369418,
+        "tau2": 0.0017949144088,
+        "I2": 26.1318973825,
+        "hr": 0.86274737126
+      }
+    },
+    "no_elixa": {
+      "label": "Without ELIXA",
+      "one_stage": {
+        "k": 9,
+        "patients": 67195,
+        "events": 7536,
+        "hr": 0.85906030747,
+        "lo": 0.82098228755,
+        "hi": 0.89890442591,
+        "ph_p": 0.0023664852773
+      },
+      "two_stage": {
+        "k": 9,
+        "trials": [
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "AMPLITUDE-O",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.78657000809,
+        "hi": 0.90934865288,
+        "tau2": 0.0028525609206,
+        "I2": 35.986876923,
+        "hr": 0.84573422377
+      },
+      "published": {
+        "k": 9,
+        "trials": [
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "AMPLITUDE-O",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.80885497284,
+        "hi": 0.90021226177,
+        "tau2": 0,
+        "I2": 0,
+        "hr": 0.85331188
+      }
+    },
+    "no_furthest": {
+      "label": "Without AMPLITUDE-O (rebuilt ratio furthest from published)",
+      "one_stage": {
+        "k": 9,
+        "patients": 69187,
+        "events": 7980,
+        "hr": 0.88227753091,
+        "lo": 0.84433969068,
+        "hi": 0.92191999279,
+        "ph_p": 0.014148697167
+      },
+      "two_stage": {
+        "k": 9,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.82108280602,
+        "hi": 0.93788463149,
+        "tau2": 0.0018266220123,
+        "I2": 27.8513945201,
+        "hr": 0.87754256019
+      },
+      "published": {
+        "k": 9,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.81888088121,
+        "hi": 0.92700489028,
+        "tau2": 0.0010121820151,
+        "I2": 17.6275862031,
+        "hr": 0.87126722734
+      }
+    }
+  },
+  "periods": [
+    {
+      "months": "0-6",
+      "k": 10,
+      "events": 1449,
+      "two_stage": {
+        "k": 10,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "AMPLITUDE-O",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.76104090455,
+        "hi": 0.96630324388,
+        "tau2": 0,
+        "I2": 0,
+        "hr": 0.85755250265
+      },
+      "one_stage": {
+        "hr": 0.85741520272,
+        "lo": 0.77312495282,
+        "hi": 0.95089523003
+      }
+    },
+    {
+      "months": "6-12",
+      "k": 10,
+      "events": 1324,
+      "two_stage": {
+        "k": 10,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "AMPLITUDE-O",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.75009210758,
+        "hi": 0.97499682867,
+        "tau2": 0.0023917482429,
+        "I2": 7.0435262206,
+        "hr": 0.85518268581
+      },
+      "one_stage": {
+        "hr": 0.8573075079,
+        "lo": 0.76934299066,
+        "hi": 0.95532964103
+      }
+    },
+    {
+      "months": "12-24",
+      "k": 10,
+      "events": 2335,
+      "two_stage": {
+        "k": 10,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "SUSTAIN-6",
+          "EXSCEL",
+          "REWIND",
+          "PIONEER-6",
+          "AMPLITUDE-O",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.70173062379,
+        "hi": 0.9257196545,
+        "tau2": 0.017156991091,
+        "I2": 48.8220324761,
+        "hr": 0.80598128428
+      },
+      "one_stage": {
+        "hr": 0.81297965494,
+        "lo": 0.74921604128,
+        "hi": 0.88217000561
+      }
+    },
+    {
+      "months": "24-36",
+      "k": 7,
+      "events": 1476,
+      "two_stage": {
+        "k": 7,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "EXSCEL",
+          "REWIND",
+          "SOUL",
+          "FLOW",
+          "HARMONY"
+        ],
+        "lo": 0.78313482927,
+        "hi": 1.0398911439,
+        "tau2": 0.0034082261819,
+        "I2": 14.4440659316,
+        "hr": 0.90242726767
+      },
+      "one_stage": {
+        "hr": 0.90308396759,
+        "lo": 0.81540566515,
+        "hi": 1.0001900739
+      }
+    },
+    {
+      "months": "after 36",
+      "k": 6,
+      "events": 1730,
+      "two_stage": {
+        "k": 6,
+        "trials": [
+          "ELIXA",
+          "LEADER",
+          "EXSCEL",
+          "REWIND",
+          "SOUL",
+          "FLOW"
+        ],
+        "lo": 0.84757633963,
+        "hi": 1.0855021651,
+        "tau2": 0,
+        "I2": 0,
+        "hr": 0.95919025836
+      },
+      "one_stage": {
+        "hr": 0.95913522917,
+        "lo": 0.87286730837,
+        "hi": 1.0539292502
+      }
+    }
+  ],
+  "steady_over_time": {
+    "chisq": 7.4113406725,
+    "df": 4,
+    "p": 0.11568294067
+  },
+  "curve": {
+    "trials": [
+      "ELIXA",
+      "LEADER",
+      "EXSCEL",
+      "REWIND",
+      "SOUL",
+      "FLOW"
+    ],
+    "months": [
+      {
+        "month": 1,
+        "placebo_pct": 0.33702014901,
+        "placebo_lo": 0.1530646804,
+        "placebo_hi": 0.741233967,
+        "prevented_pct": 0.019260990863,
+        "prevented_lo": -0.093959791674,
+        "prevented_hi": 0.1324817734,
+        "drug_pct": 0.31775915815
+      },
+      {
+        "month": 2,
+        "placebo_pct": 0.62194508969,
+        "placebo_lo": 0.29879898807,
+        "placebo_hi": 1.2922960207,
+        "prevented_pct": 0.099520202859,
+        "prevented_lo": -0.058812224881,
+        "prevented_hi": 0.2578526306,
+        "drug_pct": 0.52242488683
+      },
+      {
+        "month": 3,
+        "placebo_pct": 0.87325315161,
+        "placebo_lo": 0.44544760465,
+        "placebo_hi": 1.7083804732,
+        "prevented_pct": 0.053222824705,
+        "prevented_lo": -0.16730104455,
+        "prevented_hi": 0.27374669396,
+        "drug_pct": 0.8200303269
+      },
+      {
+        "month": 4,
+        "placebo_pct": 1.1757372137,
+        "placebo_lo": 0.6678672448,
+        "placebo_hi": 2.0657728562,
+        "prevented_pct": 0.11876115707,
+        "prevented_lo": -0.10056957445,
+        "prevented_hi": 0.33809188859,
+        "drug_pct": 1.0569760566
+      },
+      {
+        "month": 5,
+        "placebo_pct": 1.4920429076,
+        "placebo_lo": 0.86570598323,
+        "placebo_hi": 2.5656319339,
+        "prevented_pct": 0.11934653911,
+        "prevented_lo": -0.12980016692,
+        "prevented_hi": 0.36849324514,
+        "drug_pct": 1.3726963685
+      },
+      {
+        "month": 6,
+        "placebo_pct": 1.8936659135,
+        "placebo_lo": 1.1135739946,
+        "placebo_hi": 3.2112905747,
+        "prevented_pct": 0.27368221808,
+        "prevented_lo": 0.00011408572427,
+        "prevented_hi": 0.54725035043,
+        "drug_pct": 1.6199836954
+      },
+      {
+        "month": 7,
+        "placebo_pct": 2.2133039501,
+        "placebo_lo": 1.3510570718,
+        "placebo_hi": 3.6156623064,
+        "prevented_pct": 0.32109089684,
+        "prevented_lo": 0.024444476556,
+        "prevented_hi": 0.61773731712,
+        "drug_pct": 1.8922130532
+      },
+      {
+        "month": 8,
+        "placebo_pct": 2.5506893696,
+        "placebo_lo": 1.5570309739,
+        "placebo_hi": 4.1649210102,
+        "prevented_pct": 0.39444807711,
+        "prevented_lo": 0.077814628607,
+        "prevented_hi": 0.71108152561,
+        "drug_pct": 2.1562412925
+      },
+      {
+        "month": 9,
+        "placebo_pct": 2.8325796529,
+        "placebo_lo": 1.7608299896,
+        "placebo_hi": 4.5414122337,
+        "prevented_pct": 0.36315694624,
+        "prevented_lo": 0.027123951597,
+        "prevented_hi": 0.69918994088,
+        "drug_pct": 2.4694227067
+      },
+      {
+        "month": 10,
+        "placebo_pct": 3.1740950036,
+        "placebo_lo": 1.9933252037,
+        "placebo_hi": 5.0361098512,
+        "prevented_pct": 0.40961477314,
+        "prevented_lo": 0.0541221617,
+        "prevented_hi": 0.76510738458,
+        "drug_pct": 2.7644802305
+      },
+      {
+        "month": 11,
+        "placebo_pct": 3.4949292284,
+        "placebo_lo": 2.1794175444,
+        "placebo_hi": 5.5815200976,
+        "prevented_pct": 0.41243597382,
+        "prevented_lo": 0.040212344612,
+        "prevented_hi": 0.78465960304,
+        "drug_pct": 3.0824932546
+      },
+      {
+        "month": 12,
+        "placebo_pct": 3.8271428691,
+        "placebo_lo": 2.4191109511,
+        "placebo_hi": 6.0290105069,
+        "prevented_pct": 0.43844001573,
+        "prevented_lo": 0.048871108482,
+        "prevented_hi": 0.82800892298,
+        "drug_pct": 3.3887028534
+      },
+      {
+        "month": 13,
+        "placebo_pct": 4.1763744578,
+        "placebo_lo": 2.6558073707,
+        "placebo_hi": 6.5378152952,
+        "prevented_pct": 0.45718003026,
+        "prevented_lo": 0.050453046928,
+        "prevented_hi": 0.86390701359,
+        "drug_pct": 3.7191944276
+      },
+      {
+        "month": 14,
+        "placebo_pct": 4.4732010329,
+        "placebo_lo": 2.8664982331,
+        "placebo_hi": 6.9477044703,
+        "prevented_pct": 0.47311708743,
+        "prevented_lo": 0.052216107653,
+        "prevented_hi": 0.89401806721,
+        "drug_pct": 4.0000839455
+      },
+      {
+        "month": 15,
+        "placebo_pct": 4.8155663047,
+        "placebo_lo": 3.1359228568,
+        "placebo_hi": 7.3600364578,
+        "prevented_pct": 0.53650282567,
+        "prevented_lo": 0.10033572091,
+        "prevented_hi": 0.97266993043,
+        "drug_pct": 4.279063479
+      },
+      {
+        "month": 16,
+        "placebo_pct": 5.1411581035,
+        "placebo_lo": 3.3529485595,
+        "placebo_hi": 7.8435963022,
+        "prevented_pct": 0.653046313,
+        "prevented_lo": 0.20330120632,
+        "prevented_hi": 1.1027914197,
+        "drug_pct": 4.4881117905
+      },
+      {
+        "month": 17,
+        "placebo_pct": 5.5017329832,
+        "placebo_lo": 3.6335084625,
+        "placebo_hi": 8.2883599039,
+        "prevented_pct": 0.73052508532,
+        "prevented_lo": 0.26582028166,
+        "prevented_hi": 1.195229889,
+        "drug_pct": 4.7712078979
+      },
+      {
+        "month": 18,
+        "placebo_pct": 5.8468411867,
+        "placebo_lo": 3.9664208441,
+        "placebo_hi": 8.5780679595,
+        "prevented_pct": 0.83636291255,
+        "prevented_lo": 0.35661361741,
+        "prevented_hi": 1.3161122077,
+        "drug_pct": 5.0104782741
+      },
+      {
+        "month": 19,
+        "placebo_pct": 6.1596704109,
+        "placebo_lo": 4.2533046871,
+        "placebo_hi": 8.8799824501,
+        "prevented_pct": 0.88688675774,
+        "prevented_lo": 0.38175024387,
+        "prevented_hi": 1.3920232716,
+        "drug_pct": 5.2727836532
+      },
+      {
+        "month": 20,
+        "placebo_pct": 6.4709044846,
+        "placebo_lo": 4.5164936961,
+        "placebo_hi": 9.229228156,
+        "prevented_pct": 0.91184135638,
+        "prevented_lo": 0.38648983903,
+        "prevented_hi": 1.4371928737,
+        "drug_pct": 5.5590631282
+      },
+      {
+        "month": 21,
+        "placebo_pct": 6.7707367749,
+        "placebo_lo": 4.7390020184,
+        "placebo_hi": 9.6284498771,
+        "prevented_pct": 0.94585436417,
+        "prevented_lo": 0.4021788022,
+        "prevented_hi": 1.4895299261,
+        "drug_pct": 5.8248824107
+      },
+      {
+        "month": 22,
+        "placebo_pct": 7.0743036277,
+        "placebo_lo": 4.9474613976,
+        "placebo_hi": 10.0658128126,
+        "prevented_pct": 1.0044398893,
+        "prevented_lo": 0.44490590982,
+        "prevented_hi": 1.5639738688,
+        "drug_pct": 6.0698637384
+      },
+      {
+        "month": 23,
+        "placebo_pct": 7.3669121431,
+        "placebo_lo": 5.1976088351,
+        "placebo_hi": 10.3907010662,
+        "prevented_pct": 0.99153893614,
+        "prevented_lo": 0.42783105497,
+        "prevented_hi": 1.5552468173,
+        "drug_pct": 6.375373207
+      },
+      {
+        "month": 24,
+        "placebo_pct": 7.6468813663,
+        "placebo_lo": 5.4505143494,
+        "placebo_hi": 10.6770033545,
+        "prevented_pct": 0.92253147927,
+        "prevented_lo": 0.3581992364,
+        "prevented_hi": 1.4868637221,
+        "drug_pct": 6.724349887
+      },
+      {
+        "month": 25,
+        "placebo_pct": 7.9449479407,
+        "placebo_lo": 5.6857631104,
+        "placebo_hi": 11.0477730354,
+        "prevented_pct": 0.94556483607,
+        "prevented_lo": 0.27194742499,
+        "prevented_hi": 1.6191822472,
+        "drug_pct": 6.9993831046
+      },
+      {
+        "month": 26,
+        "placebo_pct": 8.2506805915,
+        "placebo_lo": 5.9361573636,
+        "placebo_hi": 11.41134327,
+        "prevented_pct": 0.97356666005,
+        "prevented_lo": 0.20119120859,
+        "prevented_hi": 1.7459421115,
+        "drug_pct": 7.2771139314
+      },
+      {
+        "month": 27,
+        "placebo_pct": 8.583608808,
+        "placebo_lo": 6.2618945853,
+        "placebo_hi": 11.7108050747,
+        "prevented_pct": 1.0139729974,
+        "prevented_lo": 0.27004787878,
+        "prevented_hi": 1.757898116,
+        "drug_pct": 7.5696358106
+      },
+      {
+        "month": 28,
+        "placebo_pct": 8.8543192466,
+        "placebo_lo": 6.4909293918,
+        "placebo_hi": 12.0212692178,
+        "prevented_pct": 0.96919299731,
+        "prevented_lo": 0.18561527987,
+        "prevented_hi": 1.7527707148,
+        "drug_pct": 7.8851262493
+      },
+      {
+        "month": 29,
+        "placebo_pct": 9.1732975282,
+        "placebo_lo": 6.8381862823,
+        "placebo_hi": 12.2517866661,
+        "prevented_pct": 1.0490469295,
+        "prevented_lo": 0.15882389725,
+        "prevented_hi": 1.9392699618,
+        "drug_pct": 8.1242505986
+      },
+      {
+        "month": 30,
+        "placebo_pct": 9.5347009821,
+        "placebo_lo": 7.1086389324,
+        "placebo_hi": 12.7302163081,
+        "prevented_pct": 1.1691220982,
+        "prevented_lo": 0.32790033362,
+        "prevented_hi": 2.0103438627,
+        "drug_pct": 8.365578884
+      },
+      {
+        "month": 31,
+        "placebo_pct": 9.8729423958,
+        "placebo_lo": 7.3249573622,
+        "placebo_hi": 13.2418363954,
+        "prevented_pct": 1.2282746608,
+        "prevented_lo": 0.41651831303,
+        "prevented_hi": 2.0400310086,
+        "drug_pct": 8.644667735
+      },
+      {
+        "month": 32,
+        "placebo_pct": 10.1185353172,
+        "placebo_lo": 7.5380595246,
+        "placebo_hi": 13.5156419887,
+        "prevented_pct": 1.2583269552,
+        "prevented_lo": 0.3938576812,
+        "prevented_hi": 2.1227962292,
+        "drug_pct": 8.8602083619
+      },
+      {
+        "month": 33,
+        "placebo_pct": 10.3146661746,
+        "placebo_lo": 7.7580785475,
+        "placebo_hi": 13.649307586,
+        "prevented_pct": 1.228386723,
+        "prevented_lo": 0.26536297827,
+        "prevented_hi": 2.1914104677,
+        "drug_pct": 9.0862794516
+      },
+      {
+        "month": 34,
+        "placebo_pct": 10.6295581366,
+        "placebo_lo": 8.118739281,
+        "placebo_hi": 13.8563319413,
+        "prevented_pct": 1.3089800512,
+        "prevented_lo": 0.40765535518,
+        "prevented_hi": 2.2103047472,
+        "drug_pct": 9.3205780854
+      },
+      {
+        "month": 35,
+        "placebo_pct": 10.8794716733,
+        "placebo_lo": 8.3218001551,
+        "placebo_hi": 14.160407736,
+        "prevented_pct": 1.247130122,
+        "prevented_lo": 0.37108629327,
+        "prevented_hi": 2.1231739507,
+        "drug_pct": 9.6323415513
+      },
+      {
+        "month": 36,
+        "placebo_pct": 11.176073703,
+        "placebo_lo": 8.5242035103,
+        "placebo_hi": 14.5847978895,
+        "prevented_pct": 1.2782824754,
+        "prevented_lo": 0.52006721063,
+        "prevented_hi": 2.0364977401,
+        "drug_pct": 9.8977912276
+      }
+    ]
+  },
+  "versions": {
+    "R": "R version 4.6.0 (2026-04-24 ucrt)",
+    "survival": "3.8.6",
+    "metafor": "5.0.1"
+  }
+}

@@ -1,0 +1,630 @@
+{
+  "status": "post hoc, exploratory",
+  "metafor_version": "5.0.1",
+  "estimators": [
+    {
+      "method": "FE",
+      "interval": "z",
+      "tau2": 0,
+      "est": 0.868075222775454,
+      "lo": 0.831375600038297,
+      "hi": 0.906394886212611
+    },
+    {
+      "method": "DL",
+      "interval": "z",
+      "tau2": 0.00213712205909071,
+      "est": 0.861970192724692,
+      "lo": 0.816555956835058,
+      "hi": 0.909910223453217
+    },
+    {
+      "method": "DL",
+      "interval": "knha",
+      "tau2": 0.00213712205909071,
+      "est": 0.861970192724692,
+      "lo": 0.808479809034936,
+      "hi": 0.918999590147757
+    },
+    {
+      "method": "PM",
+      "interval": "z",
+      "tau2": 0.00258074445226252,
+      "est": 0.861038481421136,
+      "lo": 0.814129943147861,
+      "hi": 0.910649795807063
+    },
+    {
+      "method": "PM",
+      "interval": "knha",
+      "tau2": 0.00258074445226252,
+      "est": 0.861038481421136,
+      "lo": 0.807128411328597,
+      "hi": 0.918549336242091
+    },
+    {
+      "method": "REML",
+      "interval": "z",
+      "tau2": 0.00179491440876404,
+      "est": 0.862747371262602,
+      "lo": 0.818542171869937,
+      "hi": 0.909339863235294
+    },
+    {
+      "method": "REML",
+      "interval": "knha",
+      "tau2": 0.00179491440876404,
+      "est": 0.862747371262602,
+      "lo": 0.809626405306395,
+      "hi": 0.91935369417558
+    },
+    {
+      "method": "ML",
+      "interval": "z",
+      "tau2": 0.000583465506324384,
+      "est": 0.866044063411194,
+      "lo": 0.826633603479505,
+      "hi": 0.907333450530805
+    },
+    {
+      "method": "ML",
+      "interval": "knha",
+      "tau2": 0.000583465506324384,
+      "est": 0.866044063411194,
+      "lo": 0.814694351437652,
+      "hi": 0.920630317917667
+    },
+    {
+      "method": "SJ",
+      "interval": "z",
+      "tau2": 0.0053966769905843,
+      "est": 0.856513196678633,
+      "lo": 0.801482915780447,
+      "hi": 0.91532188851498
+    },
+    {
+      "method": "SJ",
+      "interval": "knha",
+      "tau2": 0.0053966769905843,
+      "est": 0.856513196678633,
+      "lo": 0.800896727709732,
+      "hi": 0.915991826040441
+    }
+  ],
+  "measures": [
+    {
+      "measure": "RR",
+      "I2": 33.1852988188412,
+      "tau2": 0.0022222173230131,
+      "est": 0.874589821130749,
+      "lo": 0.82150423609818,
+      "hi": 0.931105795459463
+    },
+    {
+      "measure": "OR",
+      "I2": 29.9754251605916,
+      "tau2": 0.0024621952118346,
+      "est": 0.859190857882971,
+      "lo": 0.802528276402338,
+      "hi": 0.919854106049695
+    },
+    {
+      "measure": "RD",
+      "I2": 5.9508714871429e-08,
+      "tau2": 3.13243683818255e-14,
+      "est": -14.5627657585573,
+      "lo": -19.7272561667015,
+      "hi": -9.39827535041318
+    }
+  ],
+  "baseline_risk": {
+    "min": 0.0477386934673367,
+    "max": 0.148544520547945,
+    "sd": 0.0325410529115102,
+    "sd_logit": 0.386701553645049,
+    "note": "placebo-arm risk over each trial's own follow-up"
+  },
+  "subgroups": [
+    {
+      "variable": "formulation",
+      "p_between": 0.315626233836564,
+      "df": [2, 7],
+      "groups": [
+        {
+          "level": "daily injection",
+          "k": 2,
+          "trials": ["ELIXA", "LEADER"],
+          "est": 0.934045046058355,
+          "lo": 0.800073190971203,
+          "hi": 1.09045042117598
+        },
+        {
+          "level": "daily oral",
+          "k": 2,
+          "trials": ["PIONEER-6", "SOUL"],
+          "est": 0.852824193540778,
+          "lo": 0.768057698860239,
+          "hi": 0.946945921078287
+        },
+        {
+          "level": "weekly injection",
+          "k": 6,
+          "trials": ["SUSTAIN-6", "EXSCEL", "HARMONY", "REWIND", "AMPLITUDE-O", "FLOW-MACE"],
+          "est": 0.836294581429749,
+          "lo": 0.776715874991747,
+          "hi": 0.900443327408739
+        }
+      ]
+    },
+    {
+      "variable": "backbone",
+      "p_between": 0.128357925704174,
+      "df": [1, 8],
+      "groups": [
+        {
+          "level": "exendin-4-based",
+          "k": 3,
+          "trials": ["ELIXA", "EXSCEL", "AMPLITUDE-O"],
+          "est": 0.897260394740116,
+          "lo": 0.763710825267804,
+          "hi": 1.05416368255207
+        },
+        {
+          "level": "human GLP-1 analogue",
+          "k": 7,
+          "trials": ["LEADER", "SUSTAIN-6", "HARMONY", "PIONEER-6", "REWIND", "FLOW-MACE", "SOUL"],
+          "est": 0.84289338914458,
+          "lo": 0.79907375368247,
+          "hi": 0.889116007364143
+        }
+      ]
+    }
+  ],
+  "metaregression": [
+    {
+      "moderator": "median_followup_years",
+      "slope": 0.018229466297532,
+      "lo": -0.0374497297497545,
+      "hi": 0.0739086623448185,
+      "p": 0.471894361318337,
+      "p_permutation": 0.4666,
+      "r2": 0
+    },
+    {
+      "moderator": "primary_completion_year",
+      "slope": -0.00880656018692894,
+      "lo": -0.0289168928811115,
+      "hi": 0.0113037725072537,
+      "p": 0.342141908373812,
+      "p_permutation": 0.34575,
+      "r2": 0
+    }
+  ],
+  "influence": [
+    {
+      "trial": "ELIXA",
+      "rstudent": 2.49258679832215,
+      "cooks": 0.153236174871874,
+      "weight": 10.6463832425519,
+      "flagged": false
+    },
+    {
+      "trial": "LEADER",
+      "rstudent": 0.133810380869016,
+      "cooks": 0.0426786170038983,
+      "weight": 14.6907004629492,
+      "flagged": false
+    },
+    {
+      "trial": "SUSTAIN-6",
+      "rstudent": -1.1347980597498,
+      "cooks": 0.0719784721588055,
+      "weight": 4.08244818645885,
+      "flagged": false
+    },
+    {
+      "trial": "EXSCEL",
+      "rstudent": 0.853406860398059,
+      "cooks": 0.226604215743433,
+      "weight": 17.5947876231223,
+      "flagged": false
+    },
+    {
+      "trial": "HARMONY",
+      "rstudent": -1.38485860158247,
+      "cooks": 0.383044907002997,
+      "weight": 10.4247035923407,
+      "flagged": false
+    },
+    {
+      "trial": "PIONEER-6",
+      "rstudent": -0.465075278365432,
+      "cooks": 0.00442343567654639,
+      "weight": 2.34556454042737,
+      "flagged": false
+    },
+    {
+      "trial": "REWIND",
+      "rstudent": 0.308236161188969,
+      "cooks": 0.0754945535088466,
+      "weight": 14.095055895902,
+      "flagged": false
+    },
+    {
+      "trial": "AMPLITUDE-O",
+      "rstudent": -1.34353828732771,
+      "cooks": 0.122364117111499,
+      "weight": 4.73492071503814,
+      "flagged": false
+    },
+    {
+      "trial": "FLOW-MACE",
+      "rstudent": -0.461751607551748,
+      "cooks": 0.00878197841351194,
+      "weight": 6.86712999592236,
+      "flagged": false
+    },
+    {
+      "trial": "SOUL",
+      "rstudent": 0.0107592903700267,
+      "cooks": 0.0217951357550107,
+      "weight": 14.5183057452872,
+      "flagged": false
+    }
+  ],
+  "tsa": {
+    "diversity": 0.325504354926288,
+    "power": 0.9,
+    "alpha": 0.05,
+    "boundary": "O'Brien-Fleming approximation z_0.975 / sqrt(information fraction)",
+    "cumulative": [
+      {
+        "trial": "ELIXA",
+        "year": 2015,
+        "k": 1,
+        "hr": 1.017,
+        "lo": 0.885760669730315,
+        "hi": 1.16768449463319,
+        "z": 0.239128558808872,
+        "information": 201.231649524974
+      },
+      {
+        "trial": "LEADER",
+        "year": 2015,
+        "k": 2,
+        "hr": 0.934045046058355,
+        "lo": 0.800073190971203,
+        "hi": 1.09045042117598,
+        "z": -0.86376622939671,
+        "information": 160.263232482549
+      },
+      {
+        "trial": "SUSTAIN-6",
+        "year": 2016,
+        "k": 3,
+        "hr": 0.886859247169595,
+        "lo": 0.7564204055836,
+        "hi": 1.03979125693125,
+        "z": -1.47924082912527,
+        "information": 151.780518265241
+      },
+      {
+        "trial": "EXSCEL",
+        "year": 2017,
+        "k": 4,
+        "hr": 0.901833535886743,
+        "lo": 0.828080015583049,
+        "hi": 0.98215596457468,
+        "z": -2.37357622220676,
+        "information": 527.706929759122
+      },
+      {
+        "trial": "HARMONY",
+        "year": 2018,
+        "k": 5,
+        "hr": 0.873467101181439,
+        "lo": 0.794368536867968,
+        "hi": 0.960441837052662,
+        "z": -2.79335328539275,
+        "information": 426.337602309596
+      },
+      {
+        "trial": "PIONEER-6",
+        "year": 2018,
+        "k": 6,
+        "hr": 0.868873709263283,
+        "lo": 0.794812678986279,
+        "hi": 0.94983578220192,
+        "z": -3.09219366359119,
+        "information": 483.977716762205
+      },
+      {
+        "trial": "REWIND",
+        "year": 2018,
+        "k": 7,
+        "hr": 0.874459655285876,
+        "lo": 0.817070497671055,
+        "hi": 0.935879695696156,
+        "z": -3.87337103779568,
+        "information": 833.686068772157
+      },
+      {
+        "trial": "AMPLITUDE-O",
+        "year": 2020,
+        "k": 8,
+        "hr": 0.861481200348121,
+        "lo": 0.802428829257827,
+        "hi": 0.924879355642866,
+        "z": -4.11539719737357,
+        "information": 761.826917481786
+      },
+      {
+        "trial": "FLOW-MACE",
+        "year": 2024,
+        "k": 9,
+        "hr": 0.859176706079381,
+        "lo": 0.805573665541682,
+        "hi": 0.916346504168612,
+        "z": -4.61789541139262,
+        "information": 925.668046550302
+      },
+      {
+        "trial": "SOUL",
+        "year": 2024,
+        "k": 10,
+        "hr": 0.862747371262602,
+        "lo": 0.818542171869937,
+        "hi": 0.909339863235294,
+        "z": -5.50138025229213,
+        "information": 1388.59084355541
+      }
+    ],
+    "required": [
+      {
+        "rrr": 0.1,
+        "required_information": 1403.33479576974,
+        "fraction_reached": 0.989493631698737,
+        "final_boundary": 1.97034188377873,
+        "final_z": 5.50138025229213,
+        "first_crossed_k": 7,
+        "first_crossed_trial": "REWIND",
+        "holds_at_end": true
+      },
+      {
+        "rrr": 0.15,
+        "required_information": 589.805968025969,
+        "fraction_reached": 2.35431806192621,
+        "final_boundary": 1.95996398454005,
+        "final_z": 5.50138025229213,
+        "first_crossed_k": 4,
+        "first_crossed_trial": "EXSCEL",
+        "holds_at_end": true
+      },
+      {
+        "rrr": 0.2,
+        "required_information": 312.858808908111,
+        "fraction_reached": 4.43839458572908,
+        "final_boundary": 1.95996398454005,
+        "final_z": 5.50138025229213,
+        "first_crossed_k": 4,
+        "first_crossed_trial": "EXSCEL",
+        "holds_at_end": true
+      }
+    ]
+  },
+  "mixed": [
+    {
+      "id": "hf_mixed",
+      "label": "Heart failure, any reported definition",
+      "k": 8,
+      "missing": ["HARMONY", "FLOW"],
+      "I2": 0,
+      "definitions": [
+        {
+          "trial": "ELIXA",
+          "key": "hf_hosp",
+          "definition": "hospitalization for heart failure"
+        },
+        {
+          "trial": "LEADER",
+          "key": "hf_hosp",
+          "definition": "hospitalisation for heart failure"
+        },
+        {
+          "trial": "SUSTAIN-6",
+          "key": "hf_hosp",
+          "definition": "hospitalisation for heart failure"
+        },
+        {
+          "trial": "EXSCEL",
+          "key": "hf_hosp",
+          "definition": "hospitalisation for heart failure [confirmed in full text: NEJM 2017 EXSCEL Table 1]"
+        },
+        {
+          "trial": "REWIND",
+          "key": "hf_hosp_broad",
+          "definition": "HF hospitalisation OR urgent HF clinic visit (broader than hospitalisation alone) [confirmed in full text: Lancet 2019;394:121 REWIND Table 2]"
+        },
+        {
+          "trial": "PIONEER-6",
+          "key": "hf_hosp",
+          "definition": "hospitalisation for heart failure"
+        },
+        {
+          "trial": "AMPLITUDE-O",
+          "key": "hf_hosp_broad",
+          "definition": "Table 2 row 'Heart failure' not separately defined; not pooled as hospitalisation-only"
+        },
+        {
+          "trial": "SOUL",
+          "key": "hf_hosp_broad",
+          "definition": "Table 2 row 'Heart failure' not separately defined (the footnoted composite is 'Heart failure events'); not pooled as hospitalisation-only"
+        }
+      ],
+      "est": 0.906964471595533,
+      "lo": 0.834057359062404,
+      "hi": 0.98624458353951
+    },
+    {
+      "id": "mi_mixed",
+      "label": "Heart attack, non-fatal or any",
+      "k": 10,
+      "missing": [],
+      "I2": 39.4278170326997,
+      "definitions": [
+        {
+          "trial": "ELIXA",
+          "key": "mi_any",
+          "definition": "myocardial infarction (fatal or nonfatal not separated; counted once per end point)"
+        },
+        {
+          "trial": "LEADER",
+          "key": "mi_nonfatal",
+          "definition": "non-fatal MI"
+        },
+        {
+          "trial": "SUSTAIN-6",
+          "key": "mi_nonfatal",
+          "definition": "non-fatal MI"
+        },
+        {
+          "trial": "EXSCEL",
+          "key": "mi_nonfatal",
+          "definition": "nonfatal MI as a component of the primary composite (first-event)"
+        },
+        {
+          "trial": "HARMONY",
+          "key": "mi_any",
+          "definition": "MI (fatal/non-fatal not stated in registry text) [confirmed in full text: Lancet 2018 HARMONY accepted manuscript Table 2]"
+        },
+        {
+          "trial": "REWIND",
+          "key": "mi_nonfatal",
+          "definition": "non-fatal MI [confirmed in full text: Lancet 2019;394:121 REWIND Table 2]"
+        },
+        {
+          "trial": "PIONEER-6",
+          "key": "mi_nonfatal",
+          "definition": "non-fatal MI"
+        },
+        {
+          "trial": "AMPLITUDE-O",
+          "key": "mi_nonfatal",
+          "definition": "nonfatal MI"
+        },
+        {
+          "trial": "SOUL",
+          "key": "mi_nonfatal",
+          "definition": "nonfatal MI"
+        },
+        {
+          "trial": "FLOW",
+          "key": "mi_nonfatal",
+          "definition": "nonfatal MI (confirmatory secondary component of MACE)"
+        }
+      ],
+      "est": 0.875450799298748,
+      "lo": 0.792679273678562,
+      "hi": 0.966865323015375
+    },
+    {
+      "id": "stroke_mixed",
+      "label": "Stroke, non-fatal or any",
+      "k": 10,
+      "missing": [],
+      "I2": 0,
+      "definitions": [
+        {
+          "trial": "ELIXA",
+          "key": "stroke_any",
+          "definition": "stroke (fatal or nonfatal not separated)"
+        },
+        {
+          "trial": "LEADER",
+          "key": "stroke_nonfatal",
+          "definition": "non-fatal stroke"
+        },
+        {
+          "trial": "SUSTAIN-6",
+          "key": "stroke_nonfatal",
+          "definition": "non-fatal stroke"
+        },
+        {
+          "trial": "EXSCEL",
+          "key": "stroke_nonfatal",
+          "definition": "nonfatal stroke as a component of the primary composite (first-event)"
+        },
+        {
+          "trial": "HARMONY",
+          "key": "stroke_any",
+          "definition": "stroke (fatal/non-fatal not stated in registry text) [confirmed in full text: Lancet 2018 HARMONY accepted manuscript Table 2]"
+        },
+        {
+          "trial": "REWIND",
+          "key": "stroke_nonfatal",
+          "definition": "non-fatal stroke [confirmed in full text: Lancet 2019;394:121 REWIND Table 2]"
+        },
+        {
+          "trial": "PIONEER-6",
+          "key": "stroke_nonfatal",
+          "definition": "non-fatal stroke"
+        },
+        {
+          "trial": "AMPLITUDE-O",
+          "key": "stroke_nonfatal",
+          "definition": "nonfatal stroke"
+        },
+        {
+          "trial": "SOUL",
+          "key": "stroke_nonfatal",
+          "definition": "nonfatal stroke"
+        },
+        {
+          "trial": "FLOW",
+          "key": "stroke_nonfatal",
+          "definition": "nonfatal stroke (confirmatory secondary component of MACE)"
+        }
+      ],
+      "est": 0.870062376022264,
+      "lo": 0.783250863002256,
+      "hi": 0.966495632405486
+    },
+    {
+      "id": "kidney_mixed",
+      "label": "Kidney composite, each trial's own definition",
+      "k": 5,
+      "missing": ["ELIXA", "EXSCEL", "HARMONY", "PIONEER-6", "SOUL"],
+      "I2": 46.7917680355297,
+      "definitions": [
+        {
+          "trial": "LEADER",
+          "key": "kidney_composite",
+          "definition": "registry composite kidney/renal endpoint (definitions differ by trial)"
+        },
+        {
+          "trial": "SUSTAIN-6",
+          "key": "kidney_composite",
+          "definition": "new or worsening nephropathy: persistent macroalbuminuria, doubling of serum creatinine with creatinine clearance below 45, or renal-replacement therapy"
+        },
+        {
+          "trial": "REWIND",
+          "key": "kidney_composite",
+          "definition": "new macroalbuminuria, sustained eGFR decline >=30%, or chronic renal replacement therapy"
+        },
+        {
+          "trial": "AMPLITUDE-O",
+          "key": "kidney_composite",
+          "definition": "registry composite kidney/renal endpoint (definitions differ by trial)"
+        },
+        {
+          "trial": "FLOW",
+          "key": "kidney_composite",
+          "definition": "kidney-specific composite (eGFR decline >=50%, eGFR <15, kidney replacement therapy, kidney death); the primary outcome also adds CV death (HR 0.76, 0.66-0.88)"
+        }
+      ],
+      "est": 0.768560884301827,
+      "lo": 0.671046580737987,
+      "hi": 0.880245648862701
+    }
+  ]
+}

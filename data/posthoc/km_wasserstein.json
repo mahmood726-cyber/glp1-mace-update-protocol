@@ -1,0 +1,382 @@
+{
+ "note": "Rebuilt from published figures; not individual patient data. Read by AI; a person's checks of the tracings are recorded in data/new_checks.csv.",
+ "missing": {},
+ "cross_tolerance_points": 0.15,
+ "trials": {
+  "ELIXA": {
+   "horizon_months": 40.0,
+   "curve_end_months": 40.0,
+   "events_rebuilt": {
+    "drug": 397,
+    "placebo": 389
+   },
+   "events_published": {
+    "drug": 406,
+    "placebo": 399
+   },
+   "hr_rebuilt": 1.0166803833025895,
+   "hr_rebuilt_ci": [
+    0.8840125614666035,
+    1.1692582739745936
+   ],
+   "hr_published": 1.017,
+   "hr_published_ci": [
+    0.886,
+    1.168
+   ],
+   "hr_difference_percent": -0.03142740387516163,
+   "pooled": true,
+   "rmst_difference_days": -0.5460449453125,
+   "rmst_difference_days_rebuilt": -0.5212461846390166,
+   "w1_days": 4.1262721359505,
+   "share_of_w1_with_drug_worse": 0.5661668604640783,
+   "crossings_months": [
+    4.25,
+    4.88,
+    18.12
+   ],
+   "shuffle": {
+    "w1_days": 4.132170343478134,
+    "null_mean_days": 7.877082168686099,
+    "p": 0.8287928017995501,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "LEADER": {
+   "horizon_months": 53.5,
+   "curve_end_months": 53.75,
+   "events_rebuilt": {
+    "drug": 614,
+    "placebo": 702
+   },
+   "events_published": {
+    "drug": 608,
+    "placebo": 694
+   },
+   "hr_rebuilt": 0.8664344268888365,
+   "hr_rebuilt_ci": [
+    0.777502880003447,
+    0.9655380518910213
+   ],
+   "hr_published": 0.868,
+   "hr_published_ci": [
+    0.778,
+    0.968
+   ],
+   "hr_difference_percent": -0.18036556580224294,
+   "pooled": true,
+   "rmst_difference_days": 19.952245756044963,
+   "rmst_difference_days_rebuilt": 19.90192434038235,
+   "w1_days": 19.952245756044963,
+   "share_of_w1_with_drug_worse": 0.0,
+   "crossings_months": [],
+   "shuffle": {
+    "w1_days": 19.9040633559781,
+    "null_mean_days": 7.040383465944155,
+    "p": 0.006248437890527368,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "SUSTAIN-6": {
+   "horizon_months": 25.0,
+   "curve_end_months": 25.0,
+   "events_rebuilt": {
+    "drug": 106,
+    "placebo": 142
+   },
+   "events_published": {
+    "drug": 108,
+    "placebo": 146
+   },
+   "hr_rebuilt": 0.735403189517989,
+   "hr_rebuilt_ci": [
+    0.5718261502926186,
+    0.9457732055039464
+   ],
+   "hr_published": 0.74,
+   "hr_published_ci": [
+    0.58,
+    0.95
+   ],
+   "hr_difference_percent": -0.6211906056771577,
+   "pooled": true,
+   "rmst_difference_days": 9.644190359375001,
+   "rmst_difference_days_rebuilt": 9.56915512678459,
+   "w1_days": 9.680035104078124,
+   "share_of_w1_with_drug_worse": 0.0018514780327616726,
+   "crossings_months": [],
+   "shuffle": {
+    "w1_days": 9.59266076293618,
+    "null_mean_days": 3.9005024416329506,
+    "p": 0.025243689077730568,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "EXSCEL": {
+   "horizon_months": 59.5,
+   "curve_end_months": 60.0,
+   "events_rebuilt": {
+    "drug": 830,
+    "placebo": 890
+   },
+   "events_published": {
+    "drug": 839,
+    "placebo": 905
+   },
+   "hr_rebuilt": 0.9271075960031299,
+   "hr_rebuilt_ci": [
+    0.8434431074714698,
+    1.019071099108812
+   ],
+   "hr_published": 0.91,
+   "hr_published_ci": [
+    0.832,
+    1.004
+   ],
+   "hr_difference_percent": 1.8799556047395471,
+   "pooled": true,
+   "rmst_difference_days": 12.255762187803123,
+   "rmst_difference_days_rebuilt": 12.239874049659596,
+   "w1_days": 12.388804479016354,
+   "share_of_w1_with_drug_worse": 0.005369456408750802,
+   "crossings_months": [
+    2.88,
+    5.38
+   ],
+   "shuffle": {
+    "w1_days": 12.374031932578225,
+    "null_mean_days": 7.138716037688505,
+    "p": 0.09997500624843789,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "REWIND": {
+   "horizon_months": 71.75,
+   "curve_end_months": 71.75,
+   "events_rebuilt": {
+    "drug": 645,
+    "placebo": 693
+   },
+   "events_published": {
+    "drug": 594,
+    "placebo": 663
+   },
+   "hr_rebuilt": 0.9147852050138376,
+   "hr_rebuilt_ci": [
+    0.8217652591787908,
+    1.0183345693494936
+   ],
+   "hr_published": 0.88,
+   "hr_published_ci": [
+    0.79,
+    0.99
+   ],
+   "hr_difference_percent": 3.952864206117912,
+   "pooled": true,
+   "rmst_difference_days": 22.189907303193454,
+   "rmst_difference_days_rebuilt": 22.148939920832852,
+   "w1_days": 22.189907303193454,
+   "share_of_w1_with_drug_worse": 0.0,
+   "crossings_months": [],
+   "shuffle": {
+    "w1_days": 22.14591262095375,
+    "null_mean_days": 8.334858295540144,
+    "p": 0.012996750812296926,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "PIONEER-6": {
+   "horizon_months": 18.5,
+   "curve_end_months": 19.25,
+   "events_rebuilt": {
+    "drug": 62,
+    "placebo": 77
+   },
+   "events_published": {
+    "drug": 61,
+    "placebo": 76
+   },
+   "hr_rebuilt": 0.7958925770586952,
+   "hr_rebuilt_ci": [
+    0.5696510485820231,
+    1.1119877612687699
+   ],
+   "hr_published": 0.79,
+   "hr_published_ci": [
+    0.57,
+    1.11
+   ],
+   "hr_difference_percent": 0.7458958302145824,
+   "pooled": true,
+   "rmst_difference_days": 4.493975196248328,
+   "rmst_difference_days_rebuilt": 4.467600875326427,
+   "w1_days": 4.537634886050354,
+   "share_of_w1_with_drug_worse": 0.0048108420904735836,
+   "crossings_months": [
+    1.38
+   ],
+   "shuffle": {
+    "w1_days": 4.515580245725109,
+    "null_mean_days": 2.4202727442092695,
+    "p": 0.08097975506123468,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "AMPLITUDE-O": {
+   "horizon_months": 24.0,
+   "curve_end_months": 24.0,
+   "events_rebuilt": {
+    "drug": 198,
+    "placebo": 144
+   },
+   "events_published": {
+    "drug": 189,
+    "placebo": 125
+   },
+   "hr_rebuilt": 0.672393916511562,
+   "hr_rebuilt_ci": [
+    0.5424967293450674,
+    0.8333941100577222
+   ],
+   "hr_published": 0.732,
+   "hr_published_ci": [
+    0.583,
+    0.918
+   ],
+   "hr_difference_percent": -8.142907580387703,
+   "pooled": true,
+   "rmst_difference_days": 9.609362185716,
+   "rmst_difference_days_rebuilt": 9.468841528742656,
+   "w1_days": 9.609362185716,
+   "share_of_w1_with_drug_worse": 0.0,
+   "crossings_months": [],
+   "shuffle": {
+    "w1_days": 9.469484486322582,
+    "null_mean_days": 3.6845679297426424,
+    "p": 0.019745063734066485,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "SOUL": {
+   "horizon_months": 54.0,
+   "curve_end_months": 54.0,
+   "events_rebuilt": {
+    "drug": 566,
+    "placebo": 646
+   },
+   "events_published": {
+    "drug": 579,
+    "placebo": 668
+   },
+   "hr_rebuilt": 0.8581207518507377,
+   "hr_rebuilt_ci": [
+    0.7665500495081116,
+    0.9606303270470052
+   ],
+   "hr_published": 0.86,
+   "hr_published_ci": [
+    0.77,
+    0.96
+   ],
+   "hr_difference_percent": -0.2185172266584101,
+   "pooled": true,
+   "rmst_difference_days": 21.987787382127113,
+   "rmst_difference_days_rebuilt": 21.913387574757937,
+   "w1_days": 22.09924794743413,
+   "share_of_w1_with_drug_worse": 0.0025218180630430984,
+   "crossings_months": [
+    3.12
+   ],
+   "shuffle": {
+    "w1_days": 22.030910989988634,
+    "null_mean_days": 6.51186276387183,
+    "p": 0.0007498125468632841,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "FLOW": {
+   "horizon_months": 52.0,
+   "curve_end_months": 52.0,
+   "events_rebuilt": {
+    "drug": 204,
+    "placebo": 247
+   },
+   "events_published": {
+    "drug": 212,
+    "placebo": 254
+   },
+   "hr_rebuilt": 0.80727001470578,
+   "hr_rebuilt_ci": [
+    0.6706330722737742,
+    0.971745807932704
+   ],
+   "hr_published": 0.82,
+   "hr_published_ci": [
+    0.68,
+    0.98
+   ],
+   "hr_difference_percent": -1.5524372310024348,
+   "pooled": true,
+   "rmst_difference_days": 26.469984169013063,
+   "rmst_difference_days_rebuilt": 26.401325040987306,
+   "w1_days": 27.44142137536254,
+   "share_of_w1_with_drug_worse": 0.017700198416501414,
+   "crossings_months": [
+    5.38
+   ],
+   "shuffle": {
+    "w1_days": 27.344824445379484,
+    "null_mean_days": 11.169997800122578,
+    "p": 0.01799550112471882,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  },
+  "HARMONY": {
+   "horizon_months": 27.0,
+   "curve_end_months": 27.0,
+   "events_rebuilt": {
+    "drug": 341,
+    "placebo": 429
+   },
+   "events_published": {
+    "drug": 338,
+    "placebo": 428
+   },
+   "hr_rebuilt": 0.7856125424841739,
+   "hr_rebuilt_ci": [
+    0.6814790038443356,
+    0.9056582278056899
+   ],
+   "hr_published": 0.78,
+   "hr_published_ci": [
+    0.68,
+    0.9
+   ],
+   "hr_difference_percent": 0.7195567287402449,
+   "pooled": true,
+   "rmst_difference_days": 9.289776239838345,
+   "rmst_difference_days_rebuilt": 9.185044986380714,
+   "w1_days": 9.517357296237943,
+   "share_of_w1_with_drug_worse": 0.011956105529922635,
+   "crossings_months": [
+    5.88
+   ],
+   "shuffle": {
+    "w1_days": 9.406376009030563,
+    "null_mean_days": 3.1668644250369575,
+    "p": 0.004498875281179705,
+    "shuffles": 4000,
+    "seed": 20261128
+   }
+  }
+ }
+}

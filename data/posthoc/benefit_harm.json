@@ -1,0 +1,308 @@
+{
+  "mace": {
+    "k": 10,
+    "trials": ["AMPLITUDE-O", "ELIXA", "EXSCEL", "FLOW", "HARMONY", "LEADER", "PIONEER-6", "REWIND", "SOUL", "SUSTAIN-6"],
+    "tau2": 5.2466860029e-12,
+    "replicate_df": 2,
+    "agents": {
+      "albiglutide": {
+        "estimate": 0.78,
+        "lo": 0.67799705009,
+        "hi": 0.89734903702,
+        "trials": "HARMONY"
+      },
+      "dulaglutide": {
+        "estimate": 0.88,
+        "lo": 0.78610149182,
+        "hi": 0.9851145279,
+        "trials": "REWIND"
+      },
+      "efpeglenatide": {
+        "estimate": 0.732,
+        "lo": 0.58334303631,
+        "hi": 0.91854014988,
+        "trials": "AMPLITUDE-O"
+      },
+      "exenatide ER": {
+        "estimate": 0.91,
+        "lo": 0.82839257771,
+        "hi": 0.99964681274,
+        "trials": "EXSCEL"
+      },
+      "liraglutide": {
+        "estimate": 0.868,
+        "lo": 0.77816527163,
+        "hi": 0.96820563377,
+        "trials": "LEADER"
+      },
+      "lixisenatide": {
+        "estimate": 1.017,
+        "lo": 0.88576066967,
+        "hi": 1.1676844947,
+        "trials": "ELIXA"
+      },
+      "oral semaglutide": {
+        "estimate": 0.85282419353,
+        "lo": 0.76805769879,
+        "hi": 0.94694592114,
+        "trials": ["PIONEER-6", "SOUL"]
+      },
+      "semaglutide": {
+        "estimate": 0.79071722674,
+        "lo": 0.68273025407,
+        "hi": 0.91578442429,
+        "trials": ["FLOW", "SUSTAIN-6"]
+      }
+    }
+  },
+  "harms": [
+    {
+      "key": "serious_any",
+      "label": "Any serious adverse event",
+      "placebo_events": 11971,
+      "placebo_n": 35926,
+      "placebo_risk": 0.33321271503,
+      "missing": [],
+      "left_out": [],
+      "k": 10,
+      "trials": ["ELIXA", "LEADER", "SUSTAIN-6", "EXSCEL", "HARMONY", "REWIND", "PIONEER-6", "AMPLITUDE-O", "SOUL", "FLOW"],
+      "tau2": 0.00078182313996,
+      "replicate_df": 2,
+      "agents": {
+        "albiglutide": {
+          "estimate": 0.91155071779,
+          "lo": 0.827944186,
+          "hi": 1.0035999107,
+          "trials": "HARMONY"
+        },
+        "dulaglutide": {
+          "estimate": 0.97525281358,
+          "lo": 0.90703343836,
+          "hi": 1.0486030726,
+          "trials": "REWIND"
+        },
+        "efpeglenatide": {
+          "estimate": 0.98200043459,
+          "lo": 0.85810068505,
+          "hi": 1.1237898656,
+          "trials": "AMPLITUDE-O"
+        },
+        "exenatide ER": {
+          "estimate": 1.0136700434,
+          "lo": 0.92583109153,
+          "hi": 1.1098427848,
+          "trials": "EXSCEL"
+        },
+        "liraglutide": {
+          "estimate": 0.986401021,
+          "lo": 0.92140752083,
+          "hi": 1.0559789802,
+          "trials": "LEADER"
+        },
+        "lixisenatide": {
+          "estimate": 0.93453841939,
+          "lo": 0.83621760689,
+          "hi": 1.0444195986,
+          "trials": "ELIXA"
+        },
+        "oral semaglutide": {
+          "estimate": 0.93180740152,
+          "lo": 0.87587455055,
+          "hi": 0.99131209255,
+          "trials": ["PIONEER-6", "SOUL"]
+        },
+        "semaglutide": {
+          "estimate": 0.91448731737,
+          "lo": 0.85613600458,
+          "hi": 0.9768156568,
+          "trials": ["SUSTAIN-6", "FLOW"]
+        }
+      }
+    },
+    {
+      "key": "stopped",
+      "label": "Stopped the drug because of an adverse event",
+      "placebo_events": 2206,
+      "placebo_n": 28555,
+      "placebo_risk": 0.077254421292,
+      "missing": [
+        "EXSCEL"
+      ],
+      "left_out": [],
+      "k": 9,
+      "trials": ["ELIXA", "HARMONY", "SOUL", "AMPLITUDE-O", "FLOW", "LEADER", "REWIND", "SUSTAIN-6", "PIONEER-6"],
+      "tau2": 0.089472990135,
+      "replicate_df": 2,
+      "agents": {
+        "albiglutide": {
+          "estimate": 1.3316826863,
+          "lo": 0.72842789384,
+          "hi": 2.4345289245,
+          "trials": "HARMONY"
+        },
+        "dulaglutide": {
+          "estimate": 1.4566046478,
+          "lo": 0.7973680887,
+          "hi": 2.66087536,
+          "trials": "REWIND"
+        },
+        "efpeglenatide": {
+          "estimate": 1.495584989,
+          "lo": 0.76812195079,
+          "hi": 2.9120043463,
+          "trials": "AMPLITUDE-O"
+        },
+        "liraglutide": {
+          "estimate": 1.3108568222,
+          "lo": 0.71819006686,
+          "hi": 2.3926056452,
+          "trials": "LEADER"
+        },
+        "lixisenatide": {
+          "estimate": 1.5996059155,
+          "lo": 0.87068574744,
+          "hi": 2.9387630296,
+          "trials": "ELIXA"
+        },
+        "oral semaglutide": {
+          "estimate": 1.5280341913,
+          "lo": 0.99146964945,
+          "hi": 2.3549772716,
+          "trials": ["SOUL", "PIONEER-6"]
+        },
+        "semaglutide": {
+          "estimate": 1.4560669734,
+          "lo": 0.94012683905,
+          "hi": 2.2551542442,
+          "trials": ["FLOW", "SUSTAIN-6"]
+        }
+      }
+    },
+    {
+      "key": "gallbladder",
+      "label": "Serious gallbladder or bile duct event",
+      "placebo_events": 341,
+      "placebo_n": 28554,
+      "placebo_risk": 0.011942284794,
+      "missing": [
+        "EXSCEL"
+      ],
+      "left_out": {
+        "EXSCEL": "its registry record lists no gallstone or gallbladder inflammation terms (1 event against 0)"
+      },
+      "k": 9,
+      "trials": ["ELIXA", "LEADER", "SUSTAIN-6", "HARMONY", "REWIND", "PIONEER-6", "AMPLITUDE-O", "SOUL", "FLOW"],
+      "tau2": 0.026563994574,
+      "replicate_df": 2,
+      "agents": {
+        "albiglutide": {
+          "estimate": 1.6104280027,
+          "lo": 0.82567644357,
+          "hi": 3.14103469,
+          "trials": "HARMONY"
+        },
+        "dulaglutide": {
+          "estimate": 1.1662490857,
+          "lo": 0.76397028063,
+          "hi": 1.780353195,
+          "trials": "REWIND"
+        },
+        "efpeglenatide": {
+          "estimate": 2.9911699779,
+          "lo": 0.84708007393,
+          "hi": 10.5622810785,
+          "trials": "AMPLITUDE-O"
+        },
+        "liraglutide": {
+          "estimate": 1.5224302111,
+          "lo": 0.9844558268,
+          "hi": 2.3543908061,
+          "trials": "LEADER"
+        },
+        "lixisenatide": {
+          "estimate": 1.700560871,
+          "lo": 0.90023646163,
+          "hi": 3.2123862999,
+          "trials": "ELIXA"
+        },
+        "oral semaglutide": {
+          "estimate": 1.085602912,
+          "lo": 0.72576684596,
+          "hi": 1.6238461277,
+          "trials": ["PIONEER-6", "SOUL"]
+        },
+        "semaglutide": {
+          "estimate": 0.86935107046,
+          "lo": 0.54587197631,
+          "hi": 1.3845211267,
+          "trials": ["SUSTAIN-6", "FLOW"]
+        }
+      }
+    },
+    {
+      "key": "pancreatitis",
+      "label": "Serious pancreatitis",
+      "placebo_events": 132,
+      "placebo_n": 35926,
+      "placebo_risk": 0.0036742192284,
+      "missing": [],
+      "left_out": [],
+      "k": 10,
+      "trials": ["ELIXA", "LEADER", "SUSTAIN-6", "EXSCEL", "HARMONY", "REWIND", "PIONEER-6", "AMPLITUDE-O", "SOUL", "FLOW"],
+      "tau2": 5.6836157526e-10,
+      "replicate_df": 2,
+      "agents": {
+        "albiglutide": {
+          "estimate": 1.4993640025,
+          "lo": 0.53410551968,
+          "hi": 4.20907916,
+          "trials": "HARMONY"
+        },
+        "dulaglutide": {
+          "estimate": 1.6686897296,
+          "lo": 0.88084962997,
+          "hi": 3.16118134,
+          "trials": "REWIND"
+        },
+        "efpeglenatide": {
+          "estimate": 0.5816163846,
+          "lo": 0.19584775099,
+          "hi": 1.7272479113,
+          "trials": "AMPLITUDE-O"
+        },
+        "exenatide ER": {
+          "estimate": 1.6882303426,
+          "lo": 0.99700629137,
+          "hi": 2.858679744,
+          "trials": "EXSCEL"
+        },
+        "liraglutide": {
+          "estimate": 1.0615148918,
+          "lo": 0.66091042976,
+          "hi": 1.7049418724,
+          "trials": "LEADER"
+        },
+        "lixisenatide": {
+          "estimate": 0.60019795447,
+          "lo": 0.14356527137,
+          "hi": 2.5092251148,
+          "trials": "ELIXA"
+        },
+        "oral semaglutide": {
+          "estimate": 1.0862516792,
+          "lo": 0.64633200024,
+          "hi": 1.8255984696,
+          "trials": ["PIONEER-6", "SOUL"]
+        },
+        "semaglutide": {
+          "estimate": 0.7727937051,
+          "lo": 0.37222324487,
+          "hi": 1.6044406653,
+          "trials": ["SUSTAIN-6", "FLOW"]
+        }
+      }
+    }
+  ],
+  "netmeta_version": "3.5.0",
+  "note": "Star network: every comparison is with placebo, so differences between agents are indirect and consistency cannot be tested."
+}

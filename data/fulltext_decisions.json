@@ -1,0 +1,12 @@
+{
+ "excluded": {
+  "NCT00838903": "population not selected for cardiovascular risk; no MACE outcome",
+  "NCT05872620": "population not selected for cardiovascular risk; no MACE outcome",
+  "NCT01018173": "total duration about 12 months, so median follow-up under 12 months",
+  "NCT00318461": "liraglutide with metformin; primary outcomes are HbA1c at weeks 26 and 104; no major cardiovascular event outcome"
+ },
+ "ongoing": {
+  "NCT03811561": "FOCUS, primary completion 2027",
+  "NCT05441267": "ASCEND PLUS, primary completion 2028"
+ }
+}

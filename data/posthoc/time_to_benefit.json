@@ -1,0 +1,2301 @@
+{
+  "sets": {
+    "all": {
+      "label": "All trials followed that long",
+      "trials": [
+        "ELIXA",
+        "LEADER",
+        "SUSTAIN-6",
+        "EXSCEL",
+        "REWIND",
+        "PIONEER-6",
+        "AMPLITUDE-O",
+        "SOUL",
+        "FLOW",
+        "HARMONY"
+      ],
+      "times": [
+        {
+          "month": 3,
+          "days": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.03364199097,
+            "lo": -0.040870188196,
+            "hi": 0.10815417014,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.75773226915,
+            "lo": -0.74470543897,
+            "hi": 2.2601699773,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 6,
+          "days": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.1670802967,
+            "lo": -0.050894130751,
+            "hi": 0.38505472415,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 2.9780725226,
+            "lo": 0.80949451988,
+            "hi": 5.1466505254,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 9,
+          "days": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.51353203473,
+            "lo": 0.10696256973,
+            "hi": 0.92010149974,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 4.2547858294,
+            "lo": 1.6073697432,
+            "hi": 6.9022019156,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 12,
+          "days": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.97053794084,
+            "lo": 0.34013721383,
+            "hi": 1.6009386679,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 5.4297285843,
+            "lo": 2.383399744,
+            "hi": 8.4760574245,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 15,
+          "days": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 1.5582793641,
+            "lo": 0.67453169893,
+            "hi": 2.4420270292,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 8.2113220916,
+            "lo": 3.883599605,
+            "hi": 12.5390445782,
+            "tau2": 10.3233404536,
+            "I2": 29.9940384889
+          }
+        },
+        {
+          "month": 18,
+          "days": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 2.3479234301,
+            "lo": 1.1842924412,
+            "hi": 3.511554419,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 10,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 9.9147033401,
+            "lo": 6.1402091986,
+            "hi": 13.6891974816,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 21,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 3.2401032288,
+            "lo": 1.7108380848,
+            "hi": 4.7693683729,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 11.5525552146,
+            "lo": 6.5505243004,
+            "hi": 16.5545861287,
+            "tau2": 5.0971242541,
+            "I2": 13.6379087005
+          }
+        },
+        {
+          "month": 24,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 4.3453200373,
+            "lo": 2.4749363646,
+            "hi": 6.2157037101,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 13.9564077894,
+            "lo": 6.1458959641,
+            "hi": 21.7669196146,
+            "tau2": 44.0502843665,
+            "I2": 53.9770214726
+          }
+        },
+        {
+          "month": 27,
+          "days": {
+            "k": 7,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 4.9654831644,
+            "lo": 2.491582392,
+            "hi": 7.4393839367,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 7,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 12.0194992588,
+            "lo": 3.5440738266,
+            "hi": 20.4949246909,
+            "tau2": 29.7514347484,
+            "I2": 44.6026577098
+          }
+        },
+        {
+          "month": 30,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 5.4730065188,
+            "lo": 2.2721056767,
+            "hi": 8.6739073609,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 11.6912209817,
+            "lo": 3.2790033362,
+            "hi": 20.1034386272,
+            "tau2": 18.0354207368,
+            "I2": 32.2474098206
+          }
+        },
+        {
+          "month": 33,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 6.5823312216,
+            "lo": 2.8852861214,
+            "hi": 10.2793763217,
+            "tau2": 5.222402633e-13,
+            "I2": 3.9650311116e-12
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.2838672298,
+            "lo": 2.6536297827,
+            "hi": 21.9141046769,
+            "tau2": 26.384417717,
+            "I2": 38.7925884701
+          }
+        },
+        {
+          "month": 36,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 7.7301279645,
+            "lo": 3.4532999945,
+            "hi": 12.0069559345,
+            "tau2": 1.0578045579e-13,
+            "I2": 6.1766831869e-13
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.7828247538,
+            "lo": 5.2006721063,
+            "hi": 20.3649774013,
+            "tau2": 3.6266742432,
+            "I2": 7.2850099613
+          }
+        },
+        {
+          "month": 39,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 8.8833368674,
+            "lo": 4.0067159347,
+            "hi": 13.7599578001,
+            "tau2": 2.6309234613e-14,
+            "I2": 1.2063402089e-13
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.459440229,
+            "lo": 6.1561242403,
+            "hi": 20.7627562178,
+            "tau2": 4.0662995215e-13,
+            "I2": 8.0395781583e-13
+          }
+        },
+        {
+          "month": 42,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 10.7535872991,
+            "lo": 4.8419127079,
+            "hi": 16.6652618904,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 14.9906127003,
+            "lo": 6.6183470355,
+            "hi": 23.3628783652,
+            "tau2": 7.2604855857e-14,
+            "I2": 1.5326572235e-13
+          }
+        },
+        {
+          "month": 45,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.1844026717,
+            "lo": 5.6200123638,
+            "hi": 18.7487929796,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 16.0707369757,
+            "lo": 7.3921117654,
+            "hi": 24.7493621859,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 48,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.6238895831,
+            "lo": 6.3832987148,
+            "hi": 20.8644804513,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 15.417656897,
+            "lo": 6.3279099151,
+            "hi": 24.5074038789,
+            "tau2": 0,
+            "I2": 0
+          }
+        }
+      ],
+      "clear_from_days": 9,
+      "clear_from_per_1000": 6
+    },
+    "same": {
+      "label": "The same trials throughout (followed at least 3 years)",
+      "trials": [
+        "ELIXA",
+        "LEADER",
+        "EXSCEL",
+        "REWIND",
+        "SOUL",
+        "FLOW"
+      ],
+      "times": [
+        {
+          "month": 3,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 0.020661318901,
+            "lo": -0.073716739412,
+            "hi": 0.11503937721,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 0.53222824705,
+            "lo": -1.6730104455,
+            "hi": 2.7374669396,
+            "tau2": 0.096099646603,
+            "I2": 2.6829440824
+          }
+        },
+        {
+          "month": 6,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 0.12110249961,
+            "lo": -0.1539045116,
+            "hi": 0.39610951082,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 2.7368221808,
+            "lo": 0.0011408572427,
+            "hi": 5.4725035043,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 9,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 0.42887569124,
+            "lo": -0.084244849866,
+            "hi": 0.94199623236,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 3.6315694624,
+            "lo": 0.27123951597,
+            "hi": 6.9918994088,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 12,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 0.8260488921,
+            "lo": 0.028789444131,
+            "hi": 1.6233083401,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 4.3844001573,
+            "lo": 0.48871108482,
+            "hi": 8.2800892298,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 15,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 1.2871273428,
+            "lo": 0.16659597435,
+            "hi": 2.4076587112,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 5.3650282567,
+            "lo": 1.0033572091,
+            "hi": 9.7266993043,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 18,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 1.9277683318,
+            "lo": 0.44960128013,
+            "hi": 3.4059353834,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 8.3636291255,
+            "lo": 3.5661361741,
+            "hi": 13.161122077,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 21,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 2.7570157251,
+            "lo": 0.89004322163,
+            "hi": 4.6239882287,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 9.4585436417,
+            "lo": 4.021788022,
+            "hi": 14.8952992613,
+            "tau2": 2.0372787308e-14,
+            "I2": 7.8419972934e-14
+          }
+        },
+        {
+          "month": 24,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 3.6584992028,
+            "lo": 1.373612981,
+            "hi": 5.9433854245,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 9.2253147927,
+            "lo": 3.581992364,
+            "hi": 14.8686372214,
+            "tau2": 1.6501873327e-13,
+            "I2": 5.5356178207e-13
+          }
+        },
+        {
+          "month": 27,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 4.5294969951,
+            "lo": 1.7995946412,
+            "hi": 7.259399349,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 10.1397299741,
+            "lo": 2.7004787878,
+            "hi": 17.5789811603,
+            "tau2": 10.1631018095,
+            "I2": 23.1455819616
+          }
+        },
+        {
+          "month": 30,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 5.4730065188,
+            "lo": 2.2721056767,
+            "hi": 8.6739073609,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 11.6912209817,
+            "lo": 3.2790033362,
+            "hi": 20.1034386272,
+            "tau2": 18.0354207368,
+            "I2": 32.2474098206
+          }
+        },
+        {
+          "month": 33,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 6.5823312216,
+            "lo": 2.8852861214,
+            "hi": 10.2793763217,
+            "tau2": 5.222402633e-13,
+            "I2": 3.9650311116e-12
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.2838672298,
+            "lo": 2.6536297827,
+            "hi": 21.9141046769,
+            "tau2": 26.384417717,
+            "I2": 38.7925884701
+          }
+        },
+        {
+          "month": 36,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 7.7301279645,
+            "lo": 3.4532999945,
+            "hi": 12.0069559345,
+            "tau2": 1.0578045579e-13,
+            "I2": 6.1766831869e-13
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.7828247538,
+            "lo": 5.2006721063,
+            "hi": 20.3649774013,
+            "tau2": 3.6266742432,
+            "I2": 7.2850099613
+          }
+        }
+      ],
+      "clear_from_days": 12,
+      "clear_from_per_1000": 6
+    },
+    "no_elixa": {
+      "label": "Without ELIXA",
+      "trials": [
+        "LEADER",
+        "SUSTAIN-6",
+        "EXSCEL",
+        "REWIND",
+        "PIONEER-6",
+        "AMPLITUDE-O",
+        "SOUL",
+        "FLOW",
+        "HARMONY"
+      ],
+      "times": [
+        {
+          "month": 3,
+          "days": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.02986596675,
+            "lo": -0.046995635023,
+            "hi": 0.10672756852,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.67930143625,
+            "lo": -0.90589144372,
+            "hi": 2.2644943162,
+            "tau2": 8.4411672204e-14,
+            "I2": 1.946262273e-12
+          }
+        },
+        {
+          "month": 6,
+          "days": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.16145728111,
+            "lo": -0.063784362326,
+            "hi": 0.38669892454,
+            "tau2": 1.673698949e-14,
+            "I2": 1.831261403e-11
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 2.9552284906,
+            "lo": 0.70857128423,
+            "hi": 5.2018856969,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 9,
+          "days": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.50777941145,
+            "lo": 0.087061442578,
+            "hi": 0.92849738033,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 4.2751593053,
+            "lo": 1.5266068973,
+            "hi": 7.0237117132,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 12,
+          "days": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.96376954321,
+            "lo": 0.31071667873,
+            "hi": 1.6168224077,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 5.4302469534,
+            "lo": 2.2629323282,
+            "hi": 8.5975615786,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 15,
+          "days": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 1.5600728649,
+            "lo": 0.64373489629,
+            "hi": 2.4764108335,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 8.7023249836,
+            "lo": 3.9749742515,
+            "hi": 13.4296757156,
+            "tau2": 12.7434031015,
+            "I2": 36.0057377505
+          }
+        },
+        {
+          "month": 18,
+          "days": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 2.3696648278,
+            "lo": 1.1621444041,
+            "hi": 3.5771852515,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 10.3448735533,
+            "lo": 6.4088484218,
+            "hi": 14.2808986847,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 21,
+          "days": {
+            "k": 8,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 3.30679218,
+            "lo": 1.7079133926,
+            "hi": 4.9056709675,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 8,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 12.3920602355,
+            "lo": 7.4702482092,
+            "hi": 17.3138722618,
+            "tau2": 4.5730786175,
+            "I2": 13.151536577
+          }
+        },
+        {
+          "month": 24,
+          "days": {
+            "k": 8,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 4.4703589523,
+            "lo": 2.5133607424,
+            "hi": 6.4273571622,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 8,
+            "trials": [
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "AMPLITUDE-O",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 15.2303252704,
+            "lo": 7.5228455436,
+            "hi": 22.9378049972,
+            "tau2": 39.4901670875,
+            "I2": 52.8715461086
+          }
+        },
+        {
+          "month": 27,
+          "days": {
+            "k": 6,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 5.1471446274,
+            "lo": 2.4884162305,
+            "hi": 7.8058730242,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 13.3037875411,
+            "lo": 4.5302877376,
+            "hi": 22.0772873446,
+            "tau2": 28.798847983,
+            "I2": 46.2790591119
+          }
+        },
+        {
+          "month": 30,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 5.7344142061,
+            "lo": 2.1865125379,
+            "hi": 9.2823158743,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.0010556825,
+            "lo": 4.546054864,
+            "hi": 21.456056501,
+            "tau2": 12.881758262,
+            "I2": 27.9913947698
+          }
+        },
+        {
+          "month": 33,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 6.9260700314,
+            "lo": 2.8258204416,
+            "hi": 11.0263196212,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.941251525,
+            "lo": 5.1196121549,
+            "hi": 22.7628908951,
+            "tau2": 13.9003850313,
+            "I2": 27.7304152668
+          }
+        },
+        {
+          "month": 36,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 8.186672973,
+            "lo": 3.4711916159,
+            "hi": 12.9021543301,
+            "tau2": 0.18933828044,
+            "I2": 1.2580692979
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.6626831775,
+            "lo": 5.6134247125,
+            "hi": 21.7119416424,
+            "tau2": 3.1488691347,
+            "I2": 7.3035913079
+          }
+        },
+        {
+          "month": 39,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 9.4089139238,
+            "lo": 4.1032235059,
+            "hi": 14.7146043416,
+            "tau2": 0.13222801686,
+            "I2": 0.69337947672
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 14.3067779363,
+            "lo": 6.2849982811,
+            "hi": 22.3285575915,
+            "tau2": 3.1880668533e-13,
+            "I2": 7.3336289368e-13
+          }
+        },
+        {
+          "month": 42,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 10.7535872991,
+            "lo": 4.8419127079,
+            "hi": 16.6652618904,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 14.9906127003,
+            "lo": 6.6183470355,
+            "hi": 23.3628783652,
+            "tau2": 7.2604855857e-14,
+            "I2": 1.5326572235e-13
+          }
+        },
+        {
+          "month": 45,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.1844026717,
+            "lo": 5.6200123638,
+            "hi": 18.7487929796,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 16.0707369757,
+            "lo": 7.3921117654,
+            "hi": 24.7493621859,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 48,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.6238895831,
+            "lo": 6.3832987148,
+            "hi": 20.8644804513,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 15.417656897,
+            "lo": 6.3279099151,
+            "hi": 24.5074038789,
+            "tau2": 0,
+            "I2": 0
+          }
+        }
+      ],
+      "clear_from_days": 9,
+      "clear_from_per_1000": 6
+    },
+    "no_amplitude": {
+      "label": "Without AMPLITUDE-O (largest gap between rebuilt and published ratio)",
+      "trials": [
+        "ELIXA",
+        "LEADER",
+        "SUSTAIN-6",
+        "EXSCEL",
+        "REWIND",
+        "PIONEER-6",
+        "SOUL",
+        "FLOW",
+        "HARMONY"
+      ],
+      "times": [
+        {
+          "month": 3,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.02811647592,
+            "lo": -0.049483945859,
+            "hi": 0.1057168977,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.75887631182,
+            "lo": -0.88568470507,
+            "hi": 2.4034373287,
+            "tau2": 1.7868319741e-13,
+            "I2": 4.0451477299e-12
+          }
+        },
+        {
+          "month": 6,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.14851701594,
+            "lo": -0.07815224428,
+            "hi": 0.37518627617,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 2.8026691924,
+            "lo": 0.5519655362,
+            "hi": 5.0533728485,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 9,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.47570556565,
+            "lo": 0.053217959043,
+            "hi": 0.89819317226,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 3.9864125532,
+            "lo": 1.2357619033,
+            "hi": 6.737063203,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 12,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 0.91088693603,
+            "lo": 0.25582816996,
+            "hi": 1.5659457021,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 5.0930154369,
+            "lo": 1.9292509057,
+            "hi": 8.256779968,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 15,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 1.4643625034,
+            "lo": 0.54602797404,
+            "hi": 2.3826970328,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 7.5125313761,
+            "lo": 3.2203344027,
+            "hi": 11.8047283496,
+            "tau2": 7.4870612312,
+            "I2": 24.9847420398
+          }
+        },
+        {
+          "month": 18,
+          "days": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 2.2173619303,
+            "lo": 1.0082649396,
+            "hi": 3.4264589211,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 9,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "PIONEER-6",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 9.538788596,
+            "lo": 5.6162880589,
+            "hi": 13.4612891332,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 21,
+          "days": {
+            "k": 8,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 3.0701546851,
+            "lo": 1.4703911818,
+            "hi": 4.6699181884,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 8,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 11.1956471214,
+            "lo": 5.7649277723,
+            "hi": 16.6263664705,
+            "tau2": 4.8967022234,
+            "I2": 14.0702311333
+          }
+        },
+        {
+          "month": 24,
+          "days": {
+            "k": 8,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 4.135381815,
+            "lo": 2.1785523067,
+            "hi": 6.0922113232,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 8,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "SUSTAIN-6",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 11.9596370371,
+            "lo": 5.1396081157,
+            "hi": 18.7796659586,
+            "tau2": 18.106373879,
+            "I2": 34.2710098068
+          }
+        },
+        {
+          "month": 27,
+          "days": {
+            "k": 7,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 4.9654831644,
+            "lo": 2.491582392,
+            "hi": 7.4393839367,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 7,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW",
+              "HARMONY"
+            ],
+            "estimate": 12.0194992588,
+            "lo": 3.5440738266,
+            "hi": 20.4949246909,
+            "tau2": 29.7514347484,
+            "I2": 44.6026577098
+          }
+        },
+        {
+          "month": 30,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 5.4730065188,
+            "lo": 2.2721056767,
+            "hi": 8.6739073609,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 11.6912209817,
+            "lo": 3.2790033362,
+            "hi": 20.1034386272,
+            "tau2": 18.0354207368,
+            "I2": 32.2474098206
+          }
+        },
+        {
+          "month": 33,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 6.5823312216,
+            "lo": 2.8852861214,
+            "hi": 10.2793763217,
+            "tau2": 5.222402633e-13,
+            "I2": 3.9650311116e-12
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.2838672298,
+            "lo": 2.6536297827,
+            "hi": 21.9141046769,
+            "tau2": 26.384417717,
+            "I2": 38.7925884701
+          }
+        },
+        {
+          "month": 36,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 7.7301279645,
+            "lo": 3.4532999945,
+            "hi": 12.0069559345,
+            "tau2": 1.0578045579e-13,
+            "I2": 6.1766831869e-13
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.7828247538,
+            "lo": 5.2006721063,
+            "hi": 20.3649774013,
+            "tau2": 3.6266742432,
+            "I2": 7.2850099613
+          }
+        },
+        {
+          "month": 39,
+          "days": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 8.8833368674,
+            "lo": 4.0067159347,
+            "hi": 13.7599578001,
+            "tau2": 2.6309234613e-14,
+            "I2": 1.2063402089e-13
+          },
+          "per_1000": {
+            "k": 6,
+            "trials": [
+              "ELIXA",
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.459440229,
+            "lo": 6.1561242403,
+            "hi": 20.7627562178,
+            "tau2": 4.0662995215e-13,
+            "I2": 8.0395781583e-13
+          }
+        },
+        {
+          "month": 42,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 10.7535872991,
+            "lo": 4.8419127079,
+            "hi": 16.6652618904,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 14.9906127003,
+            "lo": 6.6183470355,
+            "hi": 23.3628783652,
+            "tau2": 7.2604855857e-14,
+            "I2": 1.5326572235e-13
+          }
+        },
+        {
+          "month": 45,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 12.1844026717,
+            "lo": 5.6200123638,
+            "hi": 18.7487929796,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 16.0707369757,
+            "lo": 7.3921117654,
+            "hi": 24.7493621859,
+            "tau2": 0,
+            "I2": 0
+          }
+        },
+        {
+          "month": 48,
+          "days": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 13.6238895831,
+            "lo": 6.3832987148,
+            "hi": 20.8644804513,
+            "tau2": 0,
+            "I2": 0
+          },
+          "per_1000": {
+            "k": 5,
+            "trials": [
+              "LEADER",
+              "EXSCEL",
+              "REWIND",
+              "SOUL",
+              "FLOW"
+            ],
+            "estimate": 15.417656897,
+            "lo": 6.3279099151,
+            "hi": 24.5074038789,
+            "tau2": 0,
+            "I2": 0
+          }
+        }
+      ],
+      "clear_from_days": 9,
+      "clear_from_per_1000": 6
+    }
+  },
+  "metafor_version": "5.0.1"
+}

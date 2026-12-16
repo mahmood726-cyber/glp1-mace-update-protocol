@@ -1,0 +1,5 @@
+(glp-1 or glp1 or glucagon-like peptide* or exenatide or liraglutide or lixisenatide or semaglutide or dulaglutide or albiglutide or efpeglenatide or taspoglutide or tirzepatide or orforglipron or retatrutide or survodutide or cagrilintide or cagrisema or mazdutide or ecnoglutide or maridebart or beinaglutide or loxenatide or efsubaglutide or supaglutide or ITCA 650).mp.
+(MACE or major adverse cardio* or major adverse cardiac* or major cardiovascular event* or cardiovascular outcome* or cardiovascular safety or cardiovascular death or cardiovascular mortality).mp.
+(randomized controlled trial or clinical trial, phase iii).pt. or (randomi#ed or randomly or placebo).ti,ab.
+1 and 2 and 3
+4 not (meta-analysis or systematic review or review).pt.

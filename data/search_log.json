@@ -1,0 +1,41 @@
+{
+ "searched": "2026-12-08",
+ "protocol": "https://github.com/mahmood726-cyber/glp1-mace-update-protocol/releases/tag/v1.0",
+ "pubmed": {
+  "records": 287,
+  "file": "pubmed_2026-12-08.json",
+  "sha256": "1ef48ae96c3a543af1d2b710532be08e9347e1adbfad94c7c3148c9f11cd5e1e"
+ },
+ "ctgov": {
+  "records": 187,
+  "file": "ctgov_2026-12-08.json",
+  "sha256": "bb1e5382149cf5789f29092646b210b097cf5dae102c1086b764279bdb329f54",
+  "studies_per_agent_before_size_limit": {
+   "glp-1": 1635,
+   "glp1": 1635,
+   "exenatide": 356,
+   "liraglutide": 470,
+   "lixisenatide": 75,
+   "semaglutide": 488,
+   "dulaglutide": 126,
+   "albiglutide": 38,
+   "efpeglenatide": 6,
+   "taspoglutide": 13,
+   "tirzepatide": 139,
+   "orforglipron": 40,
+   "retatrutide": 30,
+   "survodutide": 22,
+   "cagrilintide": 31,
+   "cagrisema": 23,
+   "mazdutide": 24,
+   "ecnoglutide": 9,
+   "maridebart": 21,
+   "beinaglutide": 2,
+   "loxenatide": 12,
+   "efsubaglutide": 4,
+   "supaglutide": 7,
+   "glucagon-like peptide": 783,
+   "ITCA 650": 356
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+  "status": "post hoc, exploratory",
+  "families": [
+    {
+      "family": "macro",
+      "label": "New macroalbuminuria",
+      "main": {
+        "units": 4,
+        "n_trials": 4,
+        "trials": ["LEADER", "EXSCEL", "REWIND", "AMPLITUDE-O"],
+        "I2": 3.81047044706879,
+        "tau2": 0.000294525623013796,
+        "q": 1.12295890935756,
+        "hk_narrower": false,
+        "floored": {
+          "hr": 0.754304862557542,
+          "lo": 0.65337002886659,
+          "hi": 0.870832454107151
+        },
+        "z": {
+          "hr": 0.754304862557542,
+          "lo": 0.69388722388564,
+          "hi": 0.819983141484856
+        },
+        "knha": {
+          "hr": 0.754304862557542,
+          "lo": 0.65337002886659,
+          "hi": 0.870832454107151
+        }
+      },
+      "sensitivity": {
+        "units": 5,
+        "n_trials": 5,
+        "trials": ["LEADER", "EXSCEL", "REWIND", "AMPLITUDE-O", "ELIXA"],
+        "I2": 0,
+        "tau2": 0,
+        "q": 0.966698746356434,
+        "hk_narrower": true,
+        "floored": {
+          "hr": 0.761468000107654,
+          "lo": 0.684152898319364,
+          "hi": 0.84752036659104
+        },
+        "z": {
+          "hr": 0.761468000107654,
+          "lo": 0.706036543925066,
+          "hi": 0.821251421299646
+        },
+        "knha": {
+          "hr": 0.761468000107654,
+          "lo": 0.685383989883578,
+          "hi": 0.845998044521645
+        }
+      }
+    },
+    {
+      "family": "broad",
+      "label": "Kidney composite including new macroalbuminuria",
+      "main": {
+        "units": 5,
+        "n_trials": 5,
+        "trials": ["LEADER", "SUSTAIN-6", "REWIND", "AMPLITUDE-O", "EXSCEL"],
+        "I2": 56.5818589291501,
+        "tau2": 0.00776863872925107,
+        "q": 1.05413963217794,
+        "hk_narrower": false,
+        "floored": {
+          "hr": 0.786866986858536,
+          "lo": 0.674375404047958,
+          "hi": 0.918123127402494
+        },
+        "z": {
+          "hr": 0.786866986858536,
+          "lo": 0.707677111751846,
+          "hi": 0.874918299215739
+        },
+        "knha": {
+          "hr": 0.786866986858536,
+          "lo": 0.674375404047958,
+          "hi": 0.918123127402494
+        }
+      },
+      "sensitivity": null
+    },
+    {
+      "family": "function",
+      "label": "Loss of kidney function or kidney failure (no albuminuria)",
+      "main": {
+        "units": 4,
+        "n_trials": 4,
+        "trials": ["EXSCEL", "REWIND", "SOUL", "FLOW"],
+        "I2": 0,
+        "tau2": 0,
+        "q": 0.569477880028834,
+        "hk_narrower": true,
+        "floored": {
+          "hr": 0.816543401114896,
+          "lo": 0.697234693915385,
+          "hi": 0.956267856035855
+        },
+        "z": {
+          "hr": 0.816543401114896,
+          "lo": 0.740850562792198,
+          "hi": 0.89996979065709
+        },
+        "knha": {
+          "hr": 0.816543401114896,
+          "lo": 0.724787877318521,
+          "hi": 0.919914842354998
+        }
+      },
+      "sensitivity": {
+        "units": 6,
+        "n_trials": 7,
+        "trials": ["EXSCEL", "REWIND", "SOUL", "FLOW", "LEADER", "SUSTAIN-6", "ELIXA"],
+        "I2": 1.23461067433302e-09,
+        "tau2": 1.26142755249178e-13,
+        "q": 0.829180989875,
+        "hk_narrower": true,
+        "floored": {
+          "hr": 0.839123379656445,
+          "lo": 0.757078723147547,
+          "hi": 0.930059219414659
+        },
+        "z": {
+          "hr": 0.839123379656445,
+          "lo": 0.775810218903414,
+          "hi": 0.907603469417197
+        },
+        "knha": {
+          "hr": 0.839123379656445,
+          "lo": 0.76407526258489,
+          "hi": 0.921542786117649
+        }
+      }
+    },
+    {
+      "family": "krt",
+      "label": "Kidney replacement therapy",
+      "main": {
+        "units": 3,
+        "n_trials": 3,
+        "trials": ["LEADER", "REWIND", "FLOW"],
+        "I2": 0,
+        "tau2": 0,
+        "q": 0.0750191611781431,
+        "hk_narrower": true,
+        "floored": {
+          "hr": 0.839924512260181,
+          "lo": 0.527078025777443,
+          "hi": 1.33846062972351
+        },
+        "z": {
+          "hr": 0.839924512260181,
+          "lo": 0.679294144990228,
+          "hi": 1.03853859406613
+        },
+        "knha": {
+          "hr": 0.839924512260181,
+          "lo": 0.739287128073814,
+          "hi": 0.954261422261723
+        }
+      },
+      "sensitivity": null
+    }
+  ],
+  "metafor_version": "5.0.1"
+}

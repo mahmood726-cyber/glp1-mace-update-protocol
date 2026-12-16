@@ -1,0 +1,32 @@
+{
+  "k": 10,
+  "trials": ["ELIXA", "LEADER", "SUSTAIN-6", "EXSCEL", "HARMONY", "REWIND", "PIONEER-6", "AMPLITUDE-O", "SOUL", "FLOW-MACE"],
+  "n_total_info": {
+    "min_se": 0.0479383450187642,
+    "max_se": 0.170023260308578
+  },
+  "egger": {
+    "z": -1.90428684246341,
+    "p": 0.0933494104837317,
+    "intercept": -0.0167684541433503
+  },
+  "begg": {
+    "tau": -0.377777777777778,
+    "p": 0.15574184303351
+  },
+  "trimfill": {
+    "k0": 4,
+    "hr": 0.89243949177478,
+    "lo": 0.842549080487224,
+    "hi": 0.945284096706465,
+    "side": "right"
+  },
+  "pet": {
+    "hr_at_se0": 0.983283619675816,
+    "lo": 0.86184813643834,
+    "hi": 1.1218295147894,
+    "slope_p": 0.0480276970194557
+  },
+  "caveats": "k=10: low power for any asymmetry test; trim-and-fill and PET are sensitivity analyses only. All trials are large registered CVOTs, so selective non-publication of small trials is unlikely to be the main concern; registry-completeness is in the search validation.",
+  "metafor_version": "5.0.1"
+}
